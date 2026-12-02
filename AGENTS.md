@@ -25,7 +25,7 @@ This project develops and verifies molecular-dynamics algorithms, with Brownian 
 - Search `knowledge/references/common/` for relevant engineering guidance and `knowledge/references/MD_research/` for MD-specific theory. Inventory filenames first; search large PDFs by relevant page or keyword context. Cite file names and page numbers where available.
 - Read relevant `memory/` entries before design decisions. Update memory only for durable decisions, verified facts, and unresolved questions; do not store transient reasoning or secrets.
 - Treat task artifacts under `reports/<task>/` as the detailed source of truth. Conversation compaction summaries are not evidence; reload task artifacts and source/test state after a handoff.
-- Use `env.sh` and tools under `verification/` for local checks. Smoke tests alone do not establish correctness.
+- Use `env.sh` and the validation plan/self-check tools under `verification/` for local checks. Structural or smoke checks alone do not establish correctness.
 - Use `verification/BD_VALIDATION_PLAN.md` to plan evidence; it is a validation plan, not proof that BD tests or implementation already exist.
 - Treat `md算法计算流程.md` as a candidate module catalog. Select a justified subset per requirement, document excluded modules, close dependencies, and deliver an ordered complete flow with code and module-level plus integration evidence.
 - Store durable task artifacts (requirements, design decisions, test evidence, and final report) under `reports/<task-name>/`; distinguish plans from implemented and verified results.
@@ -46,7 +46,7 @@ This project develops and verifies molecular-dynamics algorithms, with Brownian 
 - Codex launcher: `tools/codex.sh` (remote proxy, default `http://127.0.0.1:7890`; override with `MD_CODEX_PROXY`)
 - Codex plugin: Superpowers (`superpowers@openai-api-curated`), skills appear as `superpowers:<name>`; check with `codex plugin list`
 - Memory: `memory/`
-- Validation entry point: `verification/run_smoke_tests.sh`
+- Validation entry point: `verification/BD_VALIDATION_PLAN.md` and `verification/harness/`
 - Toolchain setup: `env.sh`
 
 The harness supplies project context; it does not change Codex permissions or guarantee scientific correctness.

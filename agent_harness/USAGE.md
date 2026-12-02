@@ -20,7 +20,7 @@ bash tools/apply_codex_config.sh --check
 | `bash tools/search_knowledge.sh 'Brownian|Langevin|随机' knowledge/references/MD_research` | 在指定知识库目录检索关键词；PDF shell 检索需要 Poppler。 |
 | `bash tools/install_pdf_tools.sh` | 尝试把 Poppler 安装到项目独立环境；需要可访问 Conda 源的网络。 |
 | `source env.sh` | 加载项目 Octave、LAMMPS 和可选 PDF 工具环境。 |
-| `bash verification/run_smoke_tests.sh` | 运行 Octave 与 LAMMPS 工具链冒烟测试；不等价于 MD/BD 算法正确性验证。 |
+| `verification/BD_VALIDATION_PLAN.md` | 查看 BD 实现所需的验证证据矩阵；它是计划，不是已执行的算法验证。 |
 | `tools/AtomisticSkills/venv/run --doctor` | 检查 AtomisticSkills MCP 环境；仅在相关原子模拟/MLIP 工作需要时使用。 |
 
 ## 在 Codex 中提出研究任务

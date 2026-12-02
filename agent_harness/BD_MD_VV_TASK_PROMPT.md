@@ -135,7 +135,7 @@ codex mcp list
 codex plugin list
 bash tools/check_workflow_contract.sh
 source env.sh
-bash verification/run_smoke_tests.sh
+cat verification/BD_VALIDATION_PLAN.md
 ```
 
 这些命令检查配置、框架契约和工具链可用性；实际 BD 正确性必须由本次任务的专项测试和科学验证建立。

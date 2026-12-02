@@ -44,7 +44,7 @@ check "$memory_skill" 'compaction|context.*loss' 'memory skill must define compa
 check "$knowledge_skill" 'read_doc|SEARCH_MCP_DOCUMENT_ROOT' 'knowledge workflow must explain local PDF access'
 check "$root/agent_harness/codex-config.toml" 'SEARCH_MCP_DOCUMENT_ROOT' 'freesearch must be scoped to the local knowledge corpus'
 check "$usage" 'apply_codex_config.sh --check' 'usage guide must include configuration check command'
-check "$usage" 'run_smoke_tests.sh' 'usage guide must include validation command'
+check "$usage" 'BD_VALIDATION_PLAN' 'usage guide must include validation entry point'
 
 check "$workflow" 'scientifically valid' 'workflow must preserve science before minimal-change optimization'
 check "$workflow" 'splitting|split/reordered' 'workflow must permit justified restructuring'

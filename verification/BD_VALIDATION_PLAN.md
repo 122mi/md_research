@@ -23,7 +23,7 @@ This plan defines evidence to add as the BD algorithm is specified and implement
 - Statistical tests assess stochastic properties within sampling uncertainty.
 - Integration tests exercise module interactions and state ordering.
 - Matched reference comparisons provide independent evidence only when model conventions agree.
-- `verification/run_smoke_tests.sh` checks Octave/LAMMPS tool availability and basic execution; it does not test the BD implementation.
+- Environment smoke scripts are not included in this release; tool availability must be checked separately and does not test the BD implementation.
 
 Use Octave for independent analytic calculations and statistical analysis. Use LAMMPS only for comparisons supported by an identified matching style/fix and documented convention match. If the installed build or sandbox prevents a run, record the failed command and environment limitation and continue with checks that remain valid.
 

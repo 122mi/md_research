@@ -24,7 +24,7 @@
 | 最小改动定义 | `learning/v2+v3/v2+v3suggestion.md`、`agent_harness/WORKFLOW.md` | 科学可行后比较改/增/删/拆/重排、接口、状态、昂贵调用和验证成本；必要改动允许 |
 | 专家反馈与历史报告 | `learning/v2+v3/v2+v3suggestion.md`、`learning/v2+v3/v2report.md`、`learning/v2+v3/v3report.md`、`learning/error.md` | 四份原文直接完整读取；区分专家实际确认、提问转述和报告自述，不继承推荐或PASS，无需另行生成经验总结 |
 | 最低校验/流程/交付 | `learning/checklist.md`、`agent_harness/DELIVERY_CHECKLIST.md`、phase skills | 三份交付物一致性、循环兼容性、科学/代码/参考/性能分别验收 |
-| 知识和环境 | `knowledge/references/`、`env.sh`、`verification/` | 针对本任务检索原文并检查工具；历史资料和smoke不代替算法证据 |
+| 知识和环境 | `knowledge/references/`、`env.sh`、`verification/BD_VALIDATION_PLAN.md` | 针对本任务检索原文并检查工具；历史资料和结构检查不代替算法证据 |
 
 新会话或上下文恢复后，在继续需求解释、选型或设计决策前，重新完整读取上述四份原文；摘要、记忆和上下文表不能替代原文。
 

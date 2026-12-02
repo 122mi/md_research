@@ -75,7 +75,7 @@ When the user places selection before detailed design, end phase 3 with `selecti
 | Octave | Execute delivered `.m` and perform independent analysis. | Current sources, exact command, setup, seed/sample/estimator/tolerance/uncertainty and raw result. Python-output analysis does not certify MATLAB. |
 | LAMMPS | Identified comparable component, discrete algorithm, ensemble or continuous-limit reference. | Match equations, units, timestep, constraints, boundary, ensemble and parameters; state comparison level. Same seed alone does not align RNG streams. |
 
-`tools/search_knowledge.sh` is a retrieval helper; inspect its actual capabilities before claiming vector search, OCR or reranking. `verification/run_smoke_tests.sh` checks tool availability only.
+`tools/search_knowledge.sh` is a retrieval helper; inspect its actual capabilities before claiming vector search, OCR or reranking. Environment smoke scripts are not included in this release; establish tool availability separately and do not treat it as algorithm validation.
 
 ## Validation, reference changes and acceptance
 

@@ -34,8 +34,10 @@ skills/                       # 技能唯一来源
   md/                         # 7 个 MD 研究流程技能
   tools/                      # knowledge-research / web-research / pdf-converter / memory-management
 .agents/skills/               # Codex 扁平发现视图（指向 skills/ 的软链接）
+memory/                       # 项目级持久事实、决策与开放问题
+knowledge/                    # 本地知识库清单（语料未随仓库上传）
 tools/                        # harness 辅助脚本（不含第三方 AtomisticSkills 仓库）
-verification/                 # Octave/LAMMPS 冒烟测试、交付自检工具、验证计划
+verification/                 # 验证计划 + 交付自检工具测试
 reports/templates/            # 任务输入与交付报告模板
 reports/bd_mdvv_optimized_20261202/   # 最终优化版交付
 ```
@@ -71,8 +73,9 @@ octave-cli --quiet --eval "addpath('matlab');addpath('tests');test_revision();te
 |---|---|
 | `env/`（Octave、LAMMPS、Miniforge） | 约 19 GB 二进制环境 |
 | `tools/AtomisticSkills/` | 约 22 GB 第三方上游仓库与虚拟环境 |
-| `knowledge/` | 约 114 MB 本地参考文献库 |
-| `learning/`、`memory/` | 历史专家反馈原文、会话记忆与任务输入 |
+| `knowledge/` 语料 | 约 114 MB 本地参考文献库；仓库仅保留 [`knowledge/README.md`](knowledge/README.md) 文件清单与恢复说明 |
+| `learning/` | 历史专家反馈原文与任务输入；`description.md` 与相关 skills 仍保留路径引用，需另行放入 |
+| `verification/` 冒烟脚本 | Octave/LAMMPS 冒烟脚本依赖未上传的 `env/`；仓库保留验证计划与自检工具测试 |
 | `reports/` 其它历史版本 | 旧版报告与评审记录（最终版已单独保留） |
 | `tools/mineru-open-api/`、`__pycache__/` | 第三方工具与缓存 |
 

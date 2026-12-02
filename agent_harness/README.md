@@ -31,7 +31,7 @@ This harness organizes the local project context for BD work in `md-vv`. `AGENTS
 - `../skills/md/bd-report/SKILL.md`: evidence-backed completion report.
 - `../memory/`: durable project facts, decisions, and open questions.
 - `../skills/tools/memory-management/SKILL.md`: durable memory and compaction-recovery procedure.
-- `../verification/`: existing Octave and LAMMPS executable checks.
+- `../verification/`: validation plan and delivery self-check harness tests.
 - `../tools/search_knowledge.sh`: local corpus keyword search.
 - `USAGE.md`: commands and a reusable prompt for starting a research task.
 - `../tools/install_pdf_tools.sh`: install Poppler into a separate optional prefix.
