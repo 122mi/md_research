@@ -1,0 +1,44 @@
+    N = 161
+    shared_constraints = 160
+    sparse_rcond = 0.5054
+    independent_dense_projection_error = 1.6653e-16
+    g = 1.3101e-14
+    Jv = 1.6653e-16
+    caller_rng_preserved = 1
+    source_hashes =
+    {
+      [1,1] = bd_advance.m
+      [2,1] = bd_force.m
+      [3,1] = bd_geometry.m
+      [4,1] = bd_init.m
+      [5,1] = bd_ou.m
+      [6,1] = bd_pressure.m
+      [7,1] = bd_pressure_risk.m
+      [8,1] = bd_project.m
+      [9,1] = bd_propagate.m
+      [10,1] = bd_random.m
+      [11,1] = bd_rcond.m
+      [12,1] = bd_refresh.m
+      [13,1] = bd_shake.m
+      [14,1] = bd_step.m
+      [15,1] = bd_stress.m
+      [16,1] = bd_wrap.m
+      [1,2] = 3206a85c038fc7d0ea6b5841970c0badbdf2fc4a226b78ff3b711850264e8e1f
+      [2,2] = d2960956ec42b86c89e2c1d933cc5f647d4755bb6e31ea727abcdbdf08e7b88a
+      [3,2] = 4639488e6548f5a0b4d4a4b246506f089e9b5c18df0fe85f5e88252d6c2b408d
+      [4,2] = a5c2a4d3658a6de1f2622f099142f6b02b408a8a1eb42f01a4d934eaa23829c0
+      [5,2] = 3fa3205b5024e64b08423b6b42494932706951bd5ad3e29c345dec8d2dd2dabc
+      [6,2] = a2c4f73aa160045e2cbb3964ce8f0f078fc655c3a33279ba540011469ecccb06
+      [7,2] = fa41b211247bfae32f938982869c2a1a24f84ca767d3be3b6bd990efdc0fd351
+      [8,2] = d7ff44b8ef30ba86e138860433cf719cca5d80c9e294ff614d52b534c07e58bf
+      [9,2] = 08d3e4d02cc37a4250519add5e38d78894b731a2b2009eb12ef06a11938b6fa4
+      [10,2] = 906dc67c88d3f04183f678eb779ec718451db5c069b89b60ceb71bc8aa319a73
+      [11,2] = d400253eaf96e07be241de2b2f1c5c3cce597ffd2f590696bc438855574a0034
+      [12,2] = ba8069783d06acf0f7e96fd2bfbf95e1a81783f7a24321b425d893537307ab93
+      [13,2] = 25acce77da6456feb0e44b4237acf3fe83c0e024ec858140af08857d39cb9b44
+      [14,2] = d66035ec1426baf91c90a7ce65ba6a3f4f2cba1b2896a3d381d7cf40ff84826b
+      [15,2] = a7489b48d72e14ea58e50d19785c003e755e98e71ac9955959ab928a29e9db71
+      [16,2] = 568650681dc56b09271adfa7ee451b8ce20c79eea4dfa35c29c73e069dda0862
+    }
+
+error: ignoring const execution_exception& while preparing to exit

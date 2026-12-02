@@ -1,0 +1,93 @@
+{
+  "old_tree_integrity": {
+    "root": "/data/users/lmj/md_research/reports/bd_mdvv_underdamped_20261201",
+    "initial_files": 573,
+    "final_files": 573,
+    "changed_added_removed": [],
+    "all_bytes_unchanged": true
+  },
+  "broken_report_links": [],
+  "core_modules": {
+    "bd_advance.m": {
+      "sha256": "3206a85c038fc7d0ea6b5841970c0badbdf2fc4a226b78ff3b711850264e8e1f",
+      "bytes": 1349
+    },
+    "bd_force.m": {
+      "sha256": "d2960956ec42b86c89e2c1d933cc5f647d4755bb6e31ea727abcdbdf08e7b88a",
+      "bytes": 2168
+    },
+    "bd_geometry.m": {
+      "sha256": "4639488e6548f5a0b4d4a4b246506f089e9b5c18df0fe85f5e88252d6c2b408d",
+      "bytes": 560
+    },
+    "bd_init.m": {
+      "sha256": "a5c2a4d3658a6de1f2622f099142f6b02b408a8a1eb42f01a4d934eaa23829c0",
+      "bytes": 7639
+    },
+    "bd_ou.m": {
+      "sha256": "3fa3205b5024e64b08423b6b42494932706951bd5ad3e29c345dec8d2dd2dabc",
+      "bytes": 457
+    },
+    "bd_pressure.m": {
+      "sha256": "a2c4f73aa160045e2cbb3964ce8f0f078fc655c3a33279ba540011469ecccb06",
+      "bytes": 1534
+    },
+    "bd_pressure_risk.m": {
+      "sha256": "fa41b211247bfae32f938982869c2a1a24f84ca767d3be3b6bd990efdc0fd351",
+      "bytes": 1031
+    },
+    "bd_project.m": {
+      "sha256": "d7ff44b8ef30ba86e138860433cf719cca5d80c9e294ff614d52b534c07e58bf",
+      "bytes": 866
+    },
+    "bd_propagate.m": {
+      "sha256": "08d3e4d02cc37a4250519add5e38d78894b731a2b2009eb12ef06a11938b6fa4",
+      "bytes": 585
+    },
+    "bd_random.m": {
+      "sha256": "906dc67c88d3f04183f678eb779ec718451db5c069b89b60ceb71bc8aa319a73",
+      "bytes": 385
+    },
+    "bd_rcond.m": {
+      "sha256": "d400253eaf96e07be241de2b2f1c5c3cce597ffd2f590696bc438855574a0034",
+      "bytes": 374
+    },
+    "bd_refresh.m": {
+      "sha256": "ba8069783d06acf0f7e96fd2bfbf95e1a81783f7a24321b425d893537307ab93",
+      "bytes": 437
+    },
+    "bd_shake.m": {
+      "sha256": "25acce77da6456feb0e44b4237acf3fe83c0e024ec858140af08857d39cb9b44",
+      "bytes": 1220
+    },
+    "bd_step.m": {
+      "sha256": "d66035ec1426baf91c90a7ce65ba6a3f4f2cba1b2896a3d381d7cf40ff84826b",
+      "bytes": 318
+    },
+    "bd_stress.m": {
+      "sha256": "a7489b48d72e14ea58e50d19785c003e755e98e71ac9955959ab928a29e9db71",
+      "bytes": 839
+    },
+    "bd_wrap.m": {
+      "sha256": "568650681dc56b09271adfa7ee451b8ce20c79eea4dfa35c29c73e069dda0862",
+      "bytes": 410
+    }
+  },
+  "required_artifacts": [
+    "solution-report.md",
+    "preprocessing.md",
+    "verification.md",
+    "scope.md",
+    "requirements.md",
+    "design.md",
+    "module-selection.md",
+    "module-flow.md",
+    "decisions.md",
+    "literature-review.md",
+    "revision-notes.md",
+    "self-check.json"
+  ],
+  "ensemble_analyses_pass": true,
+  "source_replay_cases": 57,
+  "interpretation": "file/hash/result structure audit, not independent scientific peer approval"
+}

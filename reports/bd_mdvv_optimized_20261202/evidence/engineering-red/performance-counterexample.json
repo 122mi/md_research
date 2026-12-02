@@ -1,0 +1,8 @@
+{
+  "fixture": "N41 E40, shared chain, same quotient COM NVT, 100 warm and1000timed steps, five alternating isolated processes",
+  "old_median_seconds": 2.9554,
+  "new_median_seconds": 11.1691,
+  "outcome": "new slower, do not claim speedup",
+  "root_cause": "condest random probes and caller RNG state save/restore on every SHAKE Newton solve for a small40x40 matrix",
+  "fix_scope": "use existing LAPACK dense rcond for size<=128; retain sparse path only for larger matrices. All accepted ensemble trajectories have <=8 constraints, so their executed branch is unchanged."
+}

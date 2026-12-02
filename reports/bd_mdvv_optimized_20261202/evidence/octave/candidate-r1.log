@@ -1,0 +1,57 @@
+merged-combo-C0-COM0-NPT0-h0.004-r1-T240 step10000/65000 elapsed9.73
+merged-combo-C0-COM0-NPT0-h0.004-r1-T240 step20000/65000 elapsed19.67
+merged-combo-C0-COM0-NPT0-h0.004-r1-T240 step30000/65000 elapsed29.51
+merged-combo-C0-COM0-NPT0-h0.004-r1-T240 step40000/65000 elapsed39.46
+merged-combo-C0-COM0-NPT0-h0.004-r1-T240 step50000/65000 elapsed49.23
+merged-combo-C0-COM0-NPT0-h0.004-r1-T240 step60000/65000 elapsed59.17
+COMPLETE merged-combo-C0-COM0-NPT0-h0.004-r1-T240 samples6000 elapsed64.178
+merged-combo-C0-COM0-NPT1-h0.004-r1-T240 step10000/65000 elapsed20.96
+merged-combo-C0-COM0-NPT1-h0.004-r1-T240 step20000/65000 elapsed42.38
+merged-combo-C0-COM0-NPT1-h0.004-r1-T240 step30000/65000 elapsed63.20
+merged-combo-C0-COM0-NPT1-h0.004-r1-T240 step40000/65000 elapsed84.02
+merged-combo-C0-COM0-NPT1-h0.004-r1-T240 step50000/65000 elapsed104.94
+merged-combo-C0-COM0-NPT1-h0.004-r1-T240 step60000/65000 elapsed125.99
+COMPLETE merged-combo-C0-COM0-NPT1-h0.004-r1-T240 samples6000 elapsed136.673
+merged-combo-C0-COM1-NPT0-h0.004-r1-T240 step10000/65000 elapsed10.27
+merged-combo-C0-COM1-NPT0-h0.004-r1-T240 step20000/65000 elapsed20.72
+merged-combo-C0-COM1-NPT0-h0.004-r1-T240 step30000/65000 elapsed31.18
+merged-combo-C0-COM1-NPT0-h0.004-r1-T240 step40000/65000 elapsed41.61
+merged-combo-C0-COM1-NPT0-h0.004-r1-T240 step50000/65000 elapsed52.01
+merged-combo-C0-COM1-NPT0-h0.004-r1-T240 step60000/65000 elapsed62.42
+COMPLETE merged-combo-C0-COM1-NPT0-h0.004-r1-T240 samples6000 elapsed67.715
+merged-combo-C0-COM1-NPT1-h0.004-r1-T240 step10000/65000 elapsed21.47
+merged-combo-C0-COM1-NPT1-h0.004-r1-T240 step20000/65000 elapsed42.97
+merged-combo-C0-COM1-NPT1-h0.004-r1-T240 step30000/65000 elapsed64.47
+merged-combo-C0-COM1-NPT1-h0.004-r1-T240 step40000/65000 elapsed85.77
+merged-combo-C0-COM1-NPT1-h0.004-r1-T240 step50000/65000 elapsed107.21
+merged-combo-C0-COM1-NPT1-h0.004-r1-T240 step60000/65000 elapsed128.51
+COMPLETE merged-combo-C0-COM1-NPT1-h0.004-r1-T240 samples6000 elapsed139.287
+merged-combo-C1-COM0-NPT0-h0.004-r1-T240 step10000/65000 elapsed16.40
+merged-combo-C1-COM0-NPT0-h0.004-r1-T240 step20000/65000 elapsed33.16
+merged-combo-C1-COM0-NPT0-h0.004-r1-T240 step30000/65000 elapsed49.99
+merged-combo-C1-COM0-NPT0-h0.004-r1-T240 step40000/65000 elapsed67.32
+merged-combo-C1-COM0-NPT0-h0.004-r1-T240 step50000/65000 elapsed84.46
+merged-combo-C1-COM0-NPT0-h0.004-r1-T240 step60000/65000 elapsed101.53
+COMPLETE merged-combo-C1-COM0-NPT0-h0.004-r1-T240 samples6000 elapsed110.002
+merged-combo-C1-COM0-NPT1-h0.004-r1-T240 step10000/65000 elapsed31.88
+merged-combo-C1-COM0-NPT1-h0.004-r1-T240 step20000/65000 elapsed64.12
+merged-combo-C1-COM0-NPT1-h0.004-r1-T240 step30000/65000 elapsed97.39
+merged-combo-C1-COM0-NPT1-h0.004-r1-T240 step40000/65000 elapsed130.85
+merged-combo-C1-COM0-NPT1-h0.004-r1-T240 step50000/65000 elapsed163.70
+merged-combo-C1-COM0-NPT1-h0.004-r1-T240 step60000/65000 elapsed196.27
+COMPLETE merged-combo-C1-COM0-NPT1-h0.004-r1-T240 samples6000 elapsed212.537
+merged-combo-C1-COM1-NPT0-h0.004-r1-T240 step10000/65000 elapsed17.25
+merged-combo-C1-COM1-NPT0-h0.004-r1-T240 step20000/65000 elapsed34.88
+merged-combo-C1-COM1-NPT0-h0.004-r1-T240 step30000/65000 elapsed52.57
+merged-combo-C1-COM1-NPT0-h0.004-r1-T240 step40000/65000 elapsed69.92
+merged-combo-C1-COM1-NPT0-h0.004-r1-T240 step50000/65000 elapsed87.37
+merged-combo-C1-COM1-NPT0-h0.004-r1-T240 step60000/65000 elapsed104.66
+COMPLETE merged-combo-C1-COM1-NPT0-h0.004-r1-T240 samples6000 elapsed113.382
+merged-combo-C1-COM1-NPT1-h0.004-r1-T240 step10000/65000 elapsed31.94
+merged-combo-C1-COM1-NPT1-h0.004-r1-T240 step20000/65000 elapsed64.46
+merged-combo-C1-COM1-NPT1-h0.004-r1-T240 step30000/65000 elapsed96.94
+merged-combo-C1-COM1-NPT1-h0.004-r1-T240 step40000/65000 elapsed129.64
+merged-combo-C1-COM1-NPT1-h0.004-r1-T240 step50000/65000 elapsed162.26
+merged-combo-C1-COM1-NPT1-h0.004-r1-T240 step60000/65000 elapsed194.45
+COMPLETE merged-combo-C1-COM1-NPT1-h0.004-r1-T240 samples6000 elapsed210.571
+error: ignoring const execution_exception& while preparing to exit

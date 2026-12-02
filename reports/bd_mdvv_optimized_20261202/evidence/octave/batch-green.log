@@ -1,0 +1,4 @@
+PASS batch_endpoints_and_restart
+PASS projected_ou_semigroup
+{"cases":[{"name":"batch_endpoints_and_restart","pass":true,"detail":{"full_boundary_restart":true,"single_step_same_as_explicit":true,"batch_partition_changes_random_consumption":true}},{"name":"projected_ou_semigroup","pass":true,"detail":{"max_error":0}}],"failures":0}
+error: ignoring const execution_exception& while preparing to exit

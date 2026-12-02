@@ -1,0 +1,33 @@
+{
+  "kind": "triatomic",
+  "C": 1,
+  "COM": 1,
+  "rep": 1,
+  "seed": 97110,
+  "steps": 1000000,
+  "warm": 20000,
+  "rows": 100000,
+  "domain_rejections": 0,
+  "min_volume": 2.876148659540445,
+  "accepted": [
+    326211,
+    293379,
+    277584
+  ],
+  "attempts": [
+    340605,
+    338938,
+    340457
+  ],
+  "elapsed": 153.67306661605835,
+  "source_hash": "b21d91fe07ef958bf66844ed749047e8e49c54c46a7ad71d55da3619f9d170d4",
+  "component": {
+    "samples": 100,
+    "max_scaled_energy_error": 8.169518837668293e-16,
+    "version": 20240829,
+    "role": "Independent MC energy component check; no dynamics copied"
+  },
+  "measure": "full V^G, physical momentum integrated independently",
+  "domain": "min(H)>2rc=1.2",
+  "reference_role": "independent Metropolis; LJ independently implemented and checked by native LAMMPS"
+}

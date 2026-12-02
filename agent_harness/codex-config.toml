@@ -1,0 +1,134 @@
+# md_research 项目级 Codex 配置副本（不含 API key）。
+# 激活：bash tools/apply_codex_config.sh
+# 认证仍由 ~/.codex/auth.json 提供；本文件可以安全复制/提交。
+
+model = "gpt-6.1-sol"
+model_reasoning_effort = "high"
+model_provider = "deeplearn"
+
+[model_providers.deeplearn]
+name = "Deep Learn"
+base_url = "https://llm.deep-learn.com/v1"
+requires_openai_auth = true
+wire_api = "responses"
+
+[tui]
+screen_reader_detection_done = true
+
+# 后备搜索：零依赖 Bing RSS + 网页抓取。
+[mcp_servers.websearch]
+command = "/usr/bin/python3"
+args = ["/data/users/lmj/md_research/tools/websearch_mcp.py"]
+default_tools_approval_mode = "approve"
+
+# 主力搜索：free-search-mcp（11 个工具，多引擎 RRF、PDF/DOCX、论文引用图）。
+# 首次启动由 uvx 从 PyPI 安装到 uv 缓存；之后离线启动。
+[mcp_servers.freesearch]
+command = "/home/lmj/.local/bin/uvx"
+args = ["--from", "free-search-mcp", "free-search-mcp"]
+default_tools_approval_mode = "approve"
+
+[mcp_servers.freesearch.env]
+SEARCH_MCP_DEFAULT_ENGINES = '["bing","yahoojp","anysearch"]'
+SEARCH_MCP_REGION = "us-en"
+# Bing 被限流时不回退到 seznam 的无关结果
+SEARCH_MCP_MIN_HEALTHY_ENGINES = "1"
+# 避免 7 天默认缓存让“最新版本”类查询过期
+SEARCH_MCP_CACHE_TTL_SECONDS = "3600"
+# 只开放项目知识库文献目录供 read_doc 读取本地 PDF/DOCX。
+SEARCH_MCP_DOCUMENT_ROOT = "/data/users/lmj/md_research/knowledge/references"
+# 搜索默认直连：2026-11-19 实测直连能拿到 anysearch+so360 的 10 条结果，
+# 走 8888 时反而只剩 seznam。需要强制走代理时取消下一行注释。
+# SEARCH_MCP_PROXY = "http://127.0.0.1:8888"
+
+# 备选（未启用）：ai-search-mcp。Node 版，轻量；本机实测 Bing HTML 会 429。
+# [mcp_servers.aisearch]
+# command = "/home/lmj/.nvm/versions/node/v24.21.0/bin/npx"
+# args = ["-y", "ai-search-mcp"]
+# default_tools_approval_mode = "approve"
+# [mcp_servers.aisearch.env]
+# SEARCH_REGION = "cn-zh"
+# SEARCH_ENGINE = "bing"
+
+# AtomisticSkills 工具 MCP（7 个，覆盖 cpu/mlip/fairchem 环境）。
+# 首次使用前运行：tools/atomistic.sh --setup
+# 缓存放在项目内，避免占满根分区。API key 在 ~/.config/atomistic_skills.yaml。
+# 生成式 stack（adit/diffcsp/mattergen）需另行 setup，默认不注册。
+
+[mcp_servers.base]
+command = "/data/users/lmj/md_research/tools/AtomisticSkills/venv/run"
+args = ["--server", "base"]
+[mcp_servers.base.env]
+UV_CACHE_DIR = "/data/users/lmj/md_research/env/uv-cache"
+ATOMISTIC_MODEL_CACHE = "/data/users/lmj/md_research/env/atomistic-cache"
+HF_HOME = "/data/users/lmj/md_research/env/hf-cache"
+
+[mcp_servers.atomate2]
+command = "/data/users/lmj/md_research/tools/AtomisticSkills/venv/run"
+args = ["--server", "atomate2"]
+[mcp_servers.atomate2.env]
+UV_CACHE_DIR = "/data/users/lmj/md_research/env/uv-cache"
+ATOMISTIC_MODEL_CACHE = "/data/users/lmj/md_research/env/atomistic-cache"
+HF_HOME = "/data/users/lmj/md_research/env/hf-cache"
+
+[mcp_servers.drugdisc]
+command = "/data/users/lmj/md_research/tools/AtomisticSkills/venv/run"
+args = ["--server", "drugdisc"]
+[mcp_servers.drugdisc.env]
+UV_CACHE_DIR = "/data/users/lmj/md_research/env/uv-cache"
+ATOMISTIC_MODEL_CACHE = "/data/users/lmj/md_research/env/atomistic-cache"
+HF_HOME = "/data/users/lmj/md_research/env/hf-cache"
+
+[mcp_servers.smol]
+command = "/data/users/lmj/md_research/tools/AtomisticSkills/venv/run"
+args = ["--server", "smol"]
+[mcp_servers.smol.env]
+UV_CACHE_DIR = "/data/users/lmj/md_research/env/uv-cache"
+ATOMISTIC_MODEL_CACHE = "/data/users/lmj/md_research/env/atomistic-cache"
+HF_HOME = "/data/users/lmj/md_research/env/hf-cache"
+
+[mcp_servers.mace]
+command = "/data/users/lmj/md_research/tools/AtomisticSkills/venv/run"
+args = ["--server", "mace"]
+[mcp_servers.mace.env]
+UV_CACHE_DIR = "/data/users/lmj/md_research/env/uv-cache"
+ATOMISTIC_MODEL_CACHE = "/data/users/lmj/md_research/env/atomistic-cache"
+HF_HOME = "/data/users/lmj/md_research/env/hf-cache"
+
+[mcp_servers.matgl]
+command = "/data/users/lmj/md_research/tools/AtomisticSkills/venv/run"
+args = ["--server", "matgl"]
+[mcp_servers.matgl.env]
+UV_CACHE_DIR = "/data/users/lmj/md_research/env/uv-cache"
+ATOMISTIC_MODEL_CACHE = "/data/users/lmj/md_research/env/atomistic-cache"
+HF_HOME = "/data/users/lmj/md_research/env/hf-cache"
+
+[mcp_servers.fairchem]
+command = "/data/users/lmj/md_research/tools/AtomisticSkills/venv/run"
+args = ["--server", "fairchem"]
+[mcp_servers.fairchem.env]
+UV_CACHE_DIR = "/data/users/lmj/md_research/env/uv-cache"
+ATOMISTIC_MODEL_CACHE = "/data/users/lmj/md_research/env/atomistic-cache"
+HF_HOME = "/data/users/lmj/md_research/env/hf-cache"
+
+# 生成式 stack（需先 tools/atomistic.sh --setup adit diffcsp mattergen）：
+# [mcp_servers.adit]
+# command = "/data/users/lmj/md_research/tools/AtomisticSkills/venv/run"
+# args = ["--server", "adit"]
+# [mcp_servers.diffcsp]
+# command = "/data/users/lmj/md_research/tools/AtomisticSkills/venv/run"
+# args = ["--server", "diffcsp"]
+# [mcp_servers.mattergen]
+# command = "/data/users/lmj/md_research/tools/AtomisticSkills/venv/run"
+# args = ["--server", "mattergen"]
+
+[projects."/data/users/lmj/md_research"]
+trust_level = "trusted"
+
+[projects."/tmp"]
+trust_level = "trusted"
+
+# Superpowers 插件（codex plugin add superpowers@openai-api-curated）。
+# apply 脚本会保留全局配置里已安装的其它 [plugins.*] 条目。
+[plugins."superpowers@openai-api-curated"]
+enabled = true

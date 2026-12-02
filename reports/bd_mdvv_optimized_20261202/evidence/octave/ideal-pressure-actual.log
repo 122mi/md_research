@@ -1,0 +1,3 @@
+ACTUAL_IDEAL full mean89.125 bound3.3073 second836.173 bound177.58
+ACTUAL_IDEAL translation_quotient mean79.1647 bound3.1374 second741.931 bound158.65
+error: ignoring const execution_exception& while preparing to exit

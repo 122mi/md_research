@@ -1,0 +1,8 @@
+FAIL conditional_pressure_risk: 'bd_pressure_risk' undefined near line 65, column 5
+PASS sparse_constraint_and_cache_regression
+{"cases":[{"name":"conditional_pressure_risk","pass":false,"detail":"'bd_pressure_risk' undefined near line 65, column 5"},{"name":"sparse_constraint_and_cache_regression","pass":true,"detail":{"position_residual":3.3306690738754696e-16,"velocity_residual":0}}],"failures":1}
+error: Revision behavior checks failed
+error: called from
+    assert at line 109 column 11
+    test_revision at line 16 column 28
+error: ignoring const execution_exception& while preparing to exit

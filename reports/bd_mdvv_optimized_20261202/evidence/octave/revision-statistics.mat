@@ -1,0 +1,1624 @@
+# Created by Octave 9.4.0, Wed Dec 02 14:02:27 2026 CST <lmj@iv-ydrvq735z4wuxjsd6ey2>
+# name: results
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: free
+# type: cell
+# rows: 1
+# columns: 15
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+0.017500000000000002
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 8
+boundary
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+13.141029430250393
+
+
+# name: discrete_target
+# type: scalar
+13.063653929922149
+
+
+# name: SE
+# type: scalar
+0.10666428768204488
+
+
+# name: z
+# type: scalar
+0.72541149441594632
+
+
+# name: D
+# type: scalar
+0.76190476190476186
+
+
+# name: Dh
+# type: scalar
+0.76192420624995938
+
+
+# name: diffusion_bias
+# type: scalar
+2.5520703071713058e-05
+
+
+# name: diffusion_within_1percent
+# type: bool
+1
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+0.017500000000000002
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 7
+twohalf
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+13.070803890975942
+
+
+# name: discrete_target
+# type: scalar
+13.063653929922149
+
+
+# name: SE
+# type: scalar
+0.10666428768204488
+
+
+# name: z
+# type: scalar
+0.067032379901193845
+
+
+# name: D
+# type: scalar
+0.76190476190476186
+
+
+# name: Dh
+# type: scalar
+0.76192420624995938
+
+
+# name: diffusion_bias
+# type: scalar
+2.5520703071713058e-05
+
+
+# name: diffusion_within_1percent
+# type: bool
+1
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+0.017500000000000002
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 14
+twohalf_merged
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+12.96737103792799
+
+
+# name: discrete_target
+# type: scalar
+13.063653929922149
+
+
+# name: SE
+# type: scalar
+0.10666428768204488
+
+
+# name: z
+# type: scalar
+0.90267224472700958
+
+
+# name: D
+# type: scalar
+0.76190476190476186
+
+
+# name: Dh
+# type: scalar
+0.76192420624995938
+
+
+# name: diffusion_bias
+# type: scalar
+2.5520703071713058e-05
+
+
+# name: diffusion_within_1percent
+# type: bool
+1
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+0.10000000000000001
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 8
+boundary
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+2.6135485920694093
+
+
+# name: discrete_target
+# type: scalar
+2.6022773797288061
+
+
+# name: SE
+# type: scalar
+0.021247505831741322
+
+
+# name: z
+# type: scalar
+0.5304722554195157
+
+
+# name: D
+# type: scalar
+0.13333333333333333
+
+
+# name: Dh
+# type: scalar
+0.13344442593033398
+
+
+# name: diffusion_bias
+# type: scalar
+0.00083319447750485054
+
+
+# name: diffusion_within_1percent
+# type: bool
+1
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+0.10000000000000001
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 7
+twohalf
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+2.5966973486456522
+
+
+# name: discrete_target
+# type: scalar
+2.6022773797288061
+
+
+# name: SE
+# type: scalar
+0.021247505831741322
+
+
+# name: z
+# type: scalar
+0.26262052249059964
+
+
+# name: D
+# type: scalar
+0.13333333333333333
+
+
+# name: Dh
+# type: scalar
+0.13344442593033398
+
+
+# name: diffusion_bias
+# type: scalar
+0.00083319447750485054
+
+
+# name: diffusion_within_1percent
+# type: bool
+1
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+0.10000000000000001
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 14
+twohalf_merged
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+2.5938626527397357
+
+
+# name: discrete_target
+# type: scalar
+2.6022773797288061
+
+
+# name: SE
+# type: scalar
+0.021247505831741322
+
+
+# name: z
+# type: scalar
+0.39603363593386048
+
+
+# name: D
+# type: scalar
+0.13333333333333333
+
+
+# name: Dh
+# type: scalar
+0.13344442593033398
+
+
+# name: diffusion_bias
+# type: scalar
+0.00083319447750485054
+
+
+# name: diffusion_within_1percent
+# type: bool
+1
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+0.5
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 8
+boundary
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+0.54361070952817969
+
+
+# name: discrete_target
+# type: scalar
+0.54178662328379124
+
+
+# name: SE
+# type: scalar
+0.0044236692550359349
+
+
+# name: z
+# type: scalar
+0.41234688653811635
+
+
+# name: D
+# type: scalar
+0.026666666666666668
+
+
+# name: Dh
+# type: scalar
+0.027219921100490645
+
+
+# name: diffusion_bias
+# type: scalar
+0.020747041268399213
+
+
+# name: diffusion_within_1percent
+# type: bool
+0
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+0.5
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 7
+twohalf
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+0.54231614329431521
+
+
+# name: discrete_target
+# type: scalar
+0.54178662328379124
+
+
+# name: SE
+# type: scalar
+0.0044236692550359349
+
+
+# name: z
+# type: scalar
+0.11970153734282168
+
+
+# name: D
+# type: scalar
+0.026666666666666668
+
+
+# name: Dh
+# type: scalar
+0.027219921100490645
+
+
+# name: diffusion_bias
+# type: scalar
+0.020747041268399213
+
+
+# name: diffusion_within_1percent
+# type: bool
+0
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+0.5
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 14
+twohalf_merged
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+0.5476315592063381
+
+
+# name: discrete_target
+# type: scalar
+0.54178662328379124
+
+
+# name: SE
+# type: scalar
+0.0044236692550359349
+
+
+# name: z
+# type: scalar
+1.3212868290035367
+
+
+# name: D
+# type: scalar
+0.026666666666666668
+
+
+# name: Dh
+# type: scalar
+0.027219921100490645
+
+
+# name: diffusion_bias
+# type: scalar
+0.020747041268399213
+
+
+# name: diffusion_within_1percent
+# type: bool
+0
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+1
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 8
+boundary
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+0.2810354558857594
+
+
+# name: discrete_target
+# type: scalar
+0.28791333943568193
+
+
+# name: SE
+# type: scalar
+0.0023508025725271814
+
+
+# name: z
+# type: scalar
+2.925759751287238
+
+
+# name: D
+# type: scalar
+0.013333333333333334
+
+
+# name: Dh
+# type: scalar
+0.014426356091591021
+
+
+# name: diffusion_bias
+# type: scalar
+0.081976706869326454
+
+
+# name: diffusion_within_1percent
+# type: bool
+0
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+1
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 7
+twohalf
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+0.29101730235055162
+
+
+# name: discrete_target
+# type: scalar
+0.28791333943568193
+
+
+# name: SE
+# type: scalar
+0.0023508025725271814
+
+
+# name: z
+# type: scalar
+1.320384344965577
+
+
+# name: D
+# type: scalar
+0.013333333333333334
+
+
+# name: Dh
+# type: scalar
+0.014426356091591021
+
+
+# name: diffusion_bias
+# type: scalar
+0.081976706869326454
+
+
+# name: diffusion_within_1percent
+# type: bool
+0
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+1
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 14
+twohalf_merged
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+0.28730251093701237
+
+
+# name: discrete_target
+# type: scalar
+0.28791333943568193
+
+
+# name: SE
+# type: scalar
+0.0023508025725271814
+
+
+# name: z
+# type: scalar
+0.25983828068254122
+
+
+# name: D
+# type: scalar
+0.013333333333333334
+
+
+# name: Dh
+# type: scalar
+0.014426356091591021
+
+
+# name: diffusion_bias
+# type: scalar
+0.081976706869326454
+
+
+# name: diffusion_within_1percent
+# type: bool
+0
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+2
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 8
+boundary
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+0.17650620834287087
+
+
+# name: discrete_target
+# type: scalar
+0.17495069445641651
+
+
+# name: SE
+# type: scalar
+0.0014284664385459537
+
+
+# name: z
+# type: scalar
+1.0889397499865181
+
+
+# name: D
+# type: scalar
+0.0066666666666666671
+
+
+# name: Dh
+# type: scalar
+0.0087535685699955436
+
+
+# name: diffusion_bias
+# type: scalar
+0.31303528549933146
+
+
+# name: diffusion_within_1percent
+# type: bool
+0
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+2
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 7
+twohalf
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+0.17464052980441519
+
+
+# name: discrete_target
+# type: scalar
+0.17495069445641651
+
+
+# name: SE
+# type: scalar
+0.0014284664385459537
+
+
+# name: z
+# type: scalar
+0.21713121402910562
+
+
+# name: D
+# type: scalar
+0.0066666666666666671
+
+
+# name: Dh
+# type: scalar
+0.0087535685699955436
+
+
+# name: diffusion_bias
+# type: scalar
+0.31303528549933146
+
+
+# name: diffusion_within_1percent
+# type: bool
+0
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: gamma_h
+# type: scalar
+2
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 14
+twohalf_merged
+
+
+# name: N
+# type: scalar
+10000
+
+
+# name: steps
+# type: scalar
+400
+
+
+# name: measured_MSD
+# type: scalar
+0.17788796709669055
+
+
+# name: discrete_target
+# type: scalar
+0.17495069445641651
+
+
+# name: SE
+# type: scalar
+0.0014284664385459537
+
+
+# name: z
+# type: scalar
+2.0562419676194268
+
+
+# name: D
+# type: scalar
+0.0066666666666666671
+
+
+# name: Dh
+# type: scalar
+0.0087535685699955436
+
+
+# name: diffusion_bias
+# type: scalar
+0.31303528549933146
+
+
+# name: diffusion_within_1percent
+# type: bool
+0
+
+
+
+
+
+
+
+# name: harmonic
+# type: cell
+# rows: 1
+# columns: 9
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 6
+# name: h
+# type: scalar
+0.10000000000000001
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 8
+boundary
+
+
+# name: target_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.4013377926421402 2.0746515617815534e-16
+ 2.0747060702652382e-16 0.53333333333333299
+
+
+# name: measured_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.39945813779040595 -0.00087880537297951259
+ -0.00087880537297951259 0.5333227181842527
+
+
+# name: max_z
+# type: scalar
+0.81119461784803548
+
+
+# name: q_bias
+# type: scalar
+0.0033444816053505022
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 6
+# name: h
+# type: scalar
+0.10000000000000001
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 7
+twohalf
+
+
+# name: target_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.40133779264214009 2.5399273384974452e-16
+ 2.1486064963328966e-16 0.53333333333333288
+
+
+# name: measured_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.39904665845888454 -7.9790987290105295e-05
+ -7.9790987290105295e-05 0.53580083341682239
+
+
+# name: max_z
+# type: scalar
+0.98877499585084849
+
+
+# name: q_bias
+# type: scalar
+0.0033444816053500581
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 6
+# name: h
+# type: scalar
+0.10000000000000001
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 14
+twohalf_merged
+
+
+# name: target_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.40133779264214009 2.5399273384974452e-16
+ 2.1486064963328966e-16 0.53333333333333288
+
+
+# name: measured_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.40002578921903797 -0.00089083966417421892
+ -0.00089083966417421892 0.53438213078819796
+
+
+# name: max_z
+# type: scalar
+0.56621571478225219
+
+
+# name: q_bias
+# type: scalar
+0.0033444816053500581
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 6
+# name: h
+# type: scalar
+0.050000000000000003
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 8
+boundary
+
+
+# name: target_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.40033361134278522 3.1049635787907259e-16
+ 2.0799320008876213e-16 0.53333333333333277
+
+
+# name: measured_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.40428392170705008 0.00011249705345969513
+ 0.00011249705345969513 0.52904637362062024
+
+
+# name: max_z
+# type: scalar
+1.7090948760377103
+
+
+# name: q_bias
+# type: scalar
+0.00083402835696300137
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 6
+# name: h
+# type: scalar
+0.050000000000000003
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 7
+twohalf
+
+
+# name: target_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.40033361134278495 2.8164349714862039e-16
+ 2.1166511665033696e-16 0.53333333333333244
+
+
+# name: measured_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.40071352919451991 -0.00090236569592066379
+ -0.00090236569592066379 0.53329815212845866
+
+
+# name: max_z
+# type: scalar
+0.47834825264624309
+
+
+# name: q_bias
+# type: scalar
+0.00083402835696233524
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 6
+# name: h
+# type: scalar
+0.050000000000000003
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 14
+twohalf_merged
+
+
+# name: target_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.40033361134278495 2.8164349714862039e-16
+ 2.1166511665033696e-16 0.53333333333333244
+
+
+# name: measured_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.39645515954994565 -0.00058164996160365483
+ -0.00058164996160365483 0.53126834534406353
+
+
+# name: max_z
+# type: scalar
+1.6780053906813728
+
+
+# name: q_bias
+# type: scalar
+0.00083402835696233524
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 6
+# name: h
+# type: scalar
+0.025000000000000001
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 8
+boundary
+
+
+# name: target_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.40008335069806433 -1.0539917681989661e-15
+ -1.0406171999670832e-15 0.53333333333333555
+
+
+# name: measured_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.39567807128381183 0.0018287470947727076
+ 0.0018287470947727076 0.53548899922207471
+
+
+# name: max_z
+# type: scalar
+1.907128644247077
+
+
+# name: q_bias
+# type: scalar
+0.00020837674516083204
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 6
+# name: h
+# type: scalar
+0.025000000000000001
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 7
+twohalf
+
+
+# name: target_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.40008335069806467 -1.1347032396269044e-15
+ -1.1547388083410235e-15 0.53333333333333588
+
+
+# name: measured_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.39991823630096851 0.0019017174316683079
+ 0.0019017174316683079 0.53489019469761012
+
+
+# name: max_z
+# type: scalar
+1.0084245037223607
+
+
+# name: q_bias
+# type: scalar
+0.00020837674516149818
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 6
+# name: h
+# type: scalar
+0.025000000000000001
+
+
+# name: scheme
+# type: sq_string
+# elements: 1
+# length: 14
+twohalf_merged
+
+
+# name: target_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.40008335069806467 -1.1347032396269044e-15
+ -1.1547388083410235e-15 0.53333333333333588
+
+
+# name: measured_covariance
+# type: matrix
+# rows: 2
+# columns: 2
+ 0.39953399454161997 -1.8296415371016329e-05
+ -1.8296415371016329e-05 0.52671978808733144
+
+
+# name: max_z
+# type: scalar
+2.1477939235376797
+
+
+# name: q_bias
+# type: scalar
+0.00020837674516149818
+
+
+
+
+
+
+
+# name: ideal_measures
+# type: cell
+# rows: 1
+# columns: 2
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 11
+# name: measure
+# type: sq_string
+# elements: 1
+# length: 4
+full
+
+
+# name: nu
+# type: scalar
+8
+
+
+# name: mean
+# type: scalar
+90.494290517682373
+
+
+# name: target
+# type: scalar
+90
+
+
+# name: variance
+# type: scalar
+920.04378050583978
+
+
+# name: variance_target
+# type: scalar
+900
+
+
+# name: independent_ensembles
+# type: scalar
+10000
+
+
+# name: h
+# type: scalar
+0.0050000000000000001
+
+
+# name: steps
+# type: scalar
+2000
+
+
+# name: z
+# type: scalar
+1.647635058941243
+
+
+# name: role
+# type: sq_string
+# elements: 1
+# length: 100
+independent vectorized SDE pressure check; delivered pressure map separately covered by module tests
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 11
+# name: measure
+# type: sq_string
+# elements: 1
+# length: 20
+translation_quotient
+
+
+# name: nu
+# type: scalar
+7
+
+
+# name: mean
+# type: scalar
+80.470154090888371
+
+
+# name: target
+# type: scalar
+80
+
+
+# name: variance
+# type: scalar
+817.99019029843657
+
+
+# name: variance_target
+# type: scalar
+800
+
+
+# name: independent_ensembles
+# type: scalar
+10000
+
+
+# name: h
+# type: scalar
+0.0050000000000000001
+
+
+# name: steps
+# type: scalar
+2000
+
+
+# name: z
+# type: scalar
+1.6622457293488193
+
+
+# name: role
+# type: sq_string
+# elements: 1
+# length: 100
+independent vectorized SDE pressure check; delivered pressure map separately covered by module tests
+
+
+
+
+
+
+
+
+

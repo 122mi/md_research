@@ -1,0 +1,12 @@
+mc-combo-C0-COM1-r1-n1000000 0 elapsed 0.0004684925079345703
+mc-combo-C0-COM1-r1-n1000000 100000 elapsed 18.035271406173706
+mc-combo-C0-COM1-r1-n1000000 200000 elapsed 35.99884247779846
+mc-combo-C0-COM1-r1-n1000000 300000 elapsed 54.074825286865234
+mc-combo-C0-COM1-r1-n1000000 400000 elapsed 72.18861484527588
+mc-combo-C0-COM1-r1-n1000000 500000 elapsed 90.11849093437195
+mc-combo-C0-COM1-r1-n1000000 600000 elapsed 108.1429328918457
+mc-combo-C0-COM1-r1-n1000000 700000 elapsed 126.06649947166443
+mc-combo-C0-COM1-r1-n1000000 800000 elapsed 144.00779676437378
+mc-combo-C0-COM1-r1-n1000000 900000 elapsed 162.05160212516785
+mc-combo-C0-COM1-r1-n1000000 1000000 elapsed 180.1836440563202
+COMPLETE mc-combo-C0-COM1-r1-n1000000 {'kind': 'combo', 'C': 0, 'COM': 1, 'rep': 1, 'seed': 92010, 'steps': 1000000, 'warm': 20000, 'rows': 100000, 'domain_rejections': 0, 'min_volume': 16.565110331748073, 'accepted': [484048, 417366, 0], 'attempts': [510267, 509733, 0], 'elapsed': 184.13414359092712, 'source_hash': 'b21d91fe07ef958bf66844ed749047e8e49c54c46a7ad71d55da3619f9d170d4', 'component': None, 'measure': 'full V^G, physical momentum integrated independently', 'domain': 'min(H)>2rc=2.0', 'reference_role': 'independent Metropolis; LJ independently implemented and checked by native LAMMPS'}

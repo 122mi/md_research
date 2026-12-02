@@ -1,0 +1,57 @@
+combo-C0-COM0-NPT0 precision1 bounds0.01529 lim0.16 K0.4363/0.6
+combo-C0-COM0-NPT1 precision1 bounds[4.347 0.009342] lim[7.235 0.16] K0.3112/0.6
+combo-C0-COM1-NPT0 precision1 bounds0.01347 lim0.16 K0.3958/0.525
+combo-C0-COM1-NPT1 precision1 bounds[3.943 0.01289] lim[7.235 0.16] K0.3828/0.525
+combo-C1-COM0-NPT0 precision1 bounds0.0329 lim0.16 K0.4218/1
+combo-C1-COM0-NPT1 precision1 bounds[5.013 0.03331] lim[7.255 0.16] K0.4397/1
+combo-C1-COM1-NPT0 precision1 bounds0.03803 lim0.16 K0.3053/0.925
+combo-C1-COM1-NPT1 precision1 bounds[5.813 0.02987] lim[7.256 0.16] K0.4781/0.925
+triatomic h0.008 precision1 bounds[2.811 0.004692 0.004185 0.002964] lim[4.044 0.08 0.035 0.035]
+triatomic h0.004 precision1 bounds[3.155 0.006627 0.00342 0.003152] lim[4.044 0.08 0.035 0.035]
+triatomic h0.002 precision1 bounds[2.463 0.004897 0.005614 0.005093] lim[4.044 0.08 0.035 0.035]
+merged-combo-C0-COM0-NPT0 precision1 bounds0.01228 lim0.16 K0.3431/0.6
+merged-combo-C0-COM0-NPT1 precision1 bounds[4.273 0.0178] lim[7.235 0.16] K0.3024/0.6
+merged-combo-C0-COM1-NPT0 precision1 bounds0.02327 lim0.16 K0.4493/0.525
+merged-combo-C0-COM1-NPT1 precision1 bounds[4.052 0.01343] lim[7.235 0.16] K0.2913/0.525
+merged-combo-C1-COM0-NPT0 precision1 bounds0.07958 lim0.16 K0.3896/1
+merged-combo-C1-COM0-NPT1 precision1 bounds[5.602 0.03208] lim[7.255 0.16] K0.3858/1
+merged-combo-C1-COM1-NPT0 precision1 bounds0.02888 lim0.16 K0.4082/0.925
+merged-combo-C1-COM1-NPT1 precision1 bounds[6.655 0.03192] lim[7.256 0.16] K0.3892/0.925
+combo-C0-COM0-NPT0 block20/tau21.92 adj0.3429 SEratio1.369 adequate1
+combo-C0-COM0-NPT1 block20/tau10.12 adj0.4585 SEratio1.221 adequate1
+combo-C0-COM1-NPT0 block20/tau23.35 adj0.3523 SEratio1.203 adequate1
+combo-C0-COM1-NPT1 block20/tau11.41 adj0.5436 SEratio1.271 adequate1
+combo-C1-COM0-NPT0 block20/tau25.05 adj0.3178 SEratio1.124 adequate1
+combo-C1-COM0-NPT1 block20/tau6.564 adj0.4752 SEratio1.215 adequate1
+combo-C1-COM1-NPT0 block20/tau23.58 adj0.471 SEratio1.143 adequate1
+combo-C1-COM1-NPT1 block20/tau8.965 adj0.3923 SEratio1.185 adequate1
+triatomic-h0.008 block20/tau22.29 adj0.5615 SEratio1.381 adequate1
+triatomic-h0.004 block20/tau25 adj0.5615 SEratio1.14 adequate1
+triatomic-h0.002 block20/tau19.97 adj0.5615 SEratio1.516 adequate1
+merged-combo-C0-COM0-NPT0 block20/tau24.12 adj0.3689 SEratio1.256 adequate1
+merged-combo-C0-COM0-NPT1 block20/tau10.03 adj0.4585 SEratio1.122 adequate1
+merged-combo-C0-COM1-NPT0 block20/tau23.98 adj0.3409 SEratio1.17 adequate1
+merged-combo-C0-COM1-NPT1 block20/tau10.59 adj0.538 SEratio1.266 adequate1
+merged-combo-C1-COM0-NPT0 block20/tau18.3 adj0.2006 SEratio1.246 adequate1
+merged-combo-C1-COM0-NPT1 block20/tau6.175 adj0.4647 SEratio1.264 adequate1
+merged-combo-C1-COM1-NPT0 block20/tau17.78 adj0.3454 SEratio1.221 adequate1
+merged-combo-C1-COM1-NPT1 block20/tau9.126 adj0.5424 SEratio1.204 adequate1
+SECOND combo-C0-COM0-NPT0 pass1
+SECOND combo-C0-COM0-NPT1 pass1
+SECOND combo-C0-COM1-NPT0 pass1
+SECOND combo-C0-COM1-NPT1 pass1
+SECOND combo-C1-COM0-NPT0 pass1
+SECOND combo-C1-COM0-NPT1 pass1
+SECOND combo-C1-COM1-NPT0 pass1
+SECOND combo-C1-COM1-NPT1 pass1
+REFINE 0.008/0.004 maxz0.91973
+REFINE 0.004/0.002 maxz1.0898
+SECOND merged-combo-C0-COM0-NPT0 pass1
+SECOND merged-combo-C0-COM0-NPT1 pass1
+SECOND merged-combo-C0-COM1-NPT0 pass1
+SECOND merged-combo-C0-COM1-NPT1 pass1
+SECOND merged-combo-C1-COM0-NPT0 pass1
+SECOND merged-combo-C1-COM0-NPT1 pass1
+SECOND merged-combo-C1-COM1-NPT0 pass1
+SECOND merged-combo-C1-COM1-NPT1 pass1
+error: ignoring const execution_exception& while preparing to exit

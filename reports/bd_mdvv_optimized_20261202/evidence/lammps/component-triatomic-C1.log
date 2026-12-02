@@ -1,0 +1,1377 @@
+LAMMPS (29 Aug 2024)
+  using 1 OpenMP thread(s) per MPI task
+units lj
+atom_style molecular
+boundary p p p
+read_data /data/users/lmj/md_research/reports/bd_mdvv_optimized_20261202/evidence/lammps/component-triatomic-C1.data
+Reading data file ...
+  orthogonal box = (0 0 0) to (4.4 4.4 4.4)
+  1 by 1 by 1 MPI processor grid
+  reading atoms ...
+  12 atoms
+  scanning bonds ...
+  1 = max bonds/atom
+  orthogonal box = (0 0 0) to (4.4 4.4 4.4)
+  1 by 1 by 1 MPI processor grid
+  reading bonds ...
+  8 bonds
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0       
+  special bond factors coul:  0        0        0       
+     2 = max # of 1-2 neighbors
+     1 = max # of 1-3 neighbors
+     1 = max # of 1-4 neighbors
+     2 = max # of special neighbors
+  special bonds CPU = 0.000 seconds
+  read_data CPU = 0.002 seconds
+bond_style harmonic
+bond_coeff 1 0 .4
+special_bonds lj 0 1 1
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        1        1       
+  special bond factors coul:  0        0        0       
+     2 = max # of 1-2 neighbors
+     1 = max # of 1-3 neighbors
+     1 = max # of 1-4 neighbors
+     2 = max # of special neighbors
+  special bonds CPU = 0.000 seconds
+pair_style lj/cut 0.6
+pair_coeff * * 0.1 0.3 0.6
+pair_modify shift yes
+neighbor .2 nsq
+neigh_modify every 1 delay 0 check yes
+thermo_style custom step pe
+thermo_modify norm no
+
+change_box all x final 0 3.5 y final 0 3.5 z final 0 3.5 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.5 4.4 4.4)
+  orthogonal box = (0 0 0) to (3.5 3.5 4.4)
+  orthogonal box = (0 0 0) to (3.5 3.5 3.5)
+run 0 pre yes post no
+
+CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE
+
+Your simulation uses code contributions which should be cited:
+
+- Type Label Framework: https://doi.org/10.1021/acs.jpcb.3c08419
+
+@Article{Gissinger24,
+ author = {Jacob R. Gissinger, Ilia Nikiforov, Yaser Afshar, Brendon Waters, Moon-ki Choi, Daniel S. Karls, Alexander Stukowski, Wonpil Im, Hendrik Heinz, Axel Kohlmeyer, and Ellad B. Tadmor},
+ title = {Type Label Framework for Bonded Force Fields in LAMMPS},
+ journal = {J. Phys. Chem. B},
+ year =    2024,
+ volume =  128,
+ number =  13,
+ pages =   {3282–-3297}
+}
+
+CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE
+
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 0.8
+  ghost atom cutoff = 0.8
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair lj/cut, perpetual
+      attributes: half, newton on
+      pair build: half/nsq/newton
+      stencil: none
+      bin: none
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 8.9e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.52 y final 0 3.52 z final 0 3.52 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.52 3.5 3.5)
+  orthogonal box = (0 0 0) to (3.52 3.52 3.5)
+  orthogonal box = (0 0 0) to (3.52 3.52 3.52)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.2e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.54 y final 0 3.54 z final 0 3.54 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.54 3.52 3.52)
+  orthogonal box = (0 0 0) to (3.54 3.54 3.52)
+  orthogonal box = (0 0 0) to (3.54 3.54 3.54)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.011611188  
+Loop time of 5.73e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.5600000000000001 y final 0 3.5600000000000001 z final 0 3.5600000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.56 3.54 3.54)
+  orthogonal box = (0 0 0) to (3.56 3.56 3.54)
+  orthogonal box = (0 0 0) to (3.56 3.56 3.56)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.5e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.5800000000000001 y final 0 3.5800000000000001 z final 0 3.5800000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.58 3.56 3.56)
+  orthogonal box = (0 0 0) to (3.58 3.58 3.56)
+  orthogonal box = (0 0 0) to (3.58 3.58 3.58)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.14e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.6000000000000001 y final 0 3.6000000000000001 z final 0 3.6000000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.6 3.58 3.58)
+  orthogonal box = (0 0 0) to (3.6 3.6 3.58)
+  orthogonal box = (0 0 0) to (3.6 3.6 3.6)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0   8.6974857    
+Loop time of 5.03e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.6200000000000001 y final 0 3.6200000000000001 z final 0 3.6200000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.62 3.6 3.6)
+  orthogonal box = (0 0 0) to (3.62 3.62 3.6)
+  orthogonal box = (0 0 0) to (3.62 3.62 3.62)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.42e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.6400000000000001 y final 0 3.6400000000000001 z final 0 3.6400000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.64 3.62 3.62)
+  orthogonal box = (0 0 0) to (3.64 3.64 3.62)
+  orthogonal box = (0 0 0) to (3.64 3.64 3.64)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.12e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.6600000000000001 y final 0 3.6600000000000001 z final 0 3.6600000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.66 3.64 3.64)
+  orthogonal box = (0 0 0) to (3.66 3.66 3.64)
+  orthogonal box = (0 0 0) to (3.66 3.66 3.66)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.01e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.6800000000000002 y final 0 3.6800000000000002 z final 0 3.6800000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.68 3.66 3.66)
+  orthogonal box = (0 0 0) to (3.68 3.68 3.66)
+  orthogonal box = (0 0 0) to (3.68 3.68 3.68)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.07e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.7000000000000002 y final 0 3.7000000000000002 z final 0 3.7000000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.7 3.68 3.68)
+  orthogonal box = (0 0 0) to (3.7 3.7 3.68)
+  orthogonal box = (0 0 0) to (3.7 3.7 3.7)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.89e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.7200000000000002 y final 0 3.7200000000000002 z final 0 3.7200000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.72 3.7 3.7)
+  orthogonal box = (0 0 0) to (3.72 3.72 3.7)
+  orthogonal box = (0 0 0) to (3.72 3.72 3.72)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 6.81e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.7400000000000002 y final 0 3.7400000000000002 z final 0 3.7400000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.74 3.72 3.72)
+  orthogonal box = (0 0 0) to (3.74 3.74 3.72)
+  orthogonal box = (0 0 0) to (3.74 3.74 3.74)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.73e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.7599999999999998 y final 0 3.7599999999999998 z final 0 3.7599999999999998 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.76 3.74 3.74)
+  orthogonal box = (0 0 0) to (3.76 3.76 3.74)
+  orthogonal box = (0 0 0) to (3.76 3.76 3.76)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.19e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.7800000000000002 y final 0 3.7800000000000002 z final 0 3.7800000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.78 3.76 3.76)
+  orthogonal box = (0 0 0) to (3.78 3.78 3.76)
+  orthogonal box = (0 0 0) to (3.78 3.78 3.78)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.1e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.7999999999999998 y final 0 3.7999999999999998 z final 0 3.7999999999999998 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.8 3.78 3.78)
+  orthogonal box = (0 0 0) to (3.8 3.8 3.78)
+  orthogonal box = (0 0 0) to (3.8 3.8 3.8)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.18e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.8199999999999998 y final 0 3.8199999999999998 z final 0 3.8199999999999998 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.82 3.8 3.8)
+  orthogonal box = (0 0 0) to (3.82 3.82 3.8)
+  orthogonal box = (0 0 0) to (3.82 3.82 3.82)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.19e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.8399999999999999 y final 0 3.8399999999999999 z final 0 3.8399999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.84 3.82 3.82)
+  orthogonal box = (0 0 0) to (3.84 3.84 3.82)
+  orthogonal box = (0 0 0) to (3.84 3.84 3.84)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.09e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.8599999999999999 y final 0 3.8599999999999999 z final 0 3.8599999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.86 3.84 3.84)
+  orthogonal box = (0 0 0) to (3.86 3.86 3.84)
+  orthogonal box = (0 0 0) to (3.86 3.86 3.86)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0   7507.0109    
+Loop time of 5.24e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.8799999999999999 y final 0 3.8799999999999999 z final 0 3.8799999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.88 3.86 3.86)
+  orthogonal box = (0 0 0) to (3.88 3.88 3.86)
+  orthogonal box = (0 0 0) to (3.88 3.88 3.88)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.04e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.8999999999999999 y final 0 3.8999999999999999 z final 0 3.8999999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.9 3.88 3.88)
+  orthogonal box = (0 0 0) to (3.9 3.9 3.88)
+  orthogonal box = (0 0 0) to (3.9 3.9 3.9)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.028386219  
+Loop time of 5.14e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.9199999999999999 y final 0 3.9199999999999999 z final 0 3.9199999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.92 3.9 3.9)
+  orthogonal box = (0 0 0) to (3.92 3.92 3.9)
+  orthogonal box = (0 0 0) to (3.92 3.92 3.92)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.27e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.9399999999999999 y final 0 3.9399999999999999 z final 0 3.9399999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.94 3.92 3.92)
+  orthogonal box = (0 0 0) to (3.94 3.94 3.92)
+  orthogonal box = (0 0 0) to (3.94 3.94 3.94)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.89e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.96 y final 0 3.96 z final 0 3.96 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.96 3.94 3.94)
+  orthogonal box = (0 0 0) to (3.96 3.96 3.94)
+  orthogonal box = (0 0 0) to (3.96 3.96 3.96)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.9e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 3.98 y final 0 3.98 z final 0 3.98 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (3.98 3.96 3.96)
+  orthogonal box = (0 0 0) to (3.98 3.98 3.96)
+  orthogonal box = (0 0 0) to (3.98 3.98 3.98)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.03e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4 y final 0 4 z final 0 4 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4 3.98 3.98)
+  orthogonal box = (0 0 0) to (4 4 3.98)
+  orthogonal box = (0 0 0) to (4 4 4)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.89e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.0199999999999996 y final 0 4.0199999999999996 z final 0 4.0199999999999996 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.02 4 4)
+  orthogonal box = (0 0 0) to (4.02 4.02 4)
+  orthogonal box = (0 0 0) to (4.02 4.02 4.02)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.91e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.04 y final 0 4.04 z final 0 4.04 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.04 4.02 4.02)
+  orthogonal box = (0 0 0) to (4.04 4.04 4.02)
+  orthogonal box = (0 0 0) to (4.04 4.04 4.04)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.0600000000000005 y final 0 4.0600000000000005 z final 0 4.0600000000000005 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.06 4.04 4.04)
+  orthogonal box = (0 0 0) to (4.06 4.06 4.04)
+  orthogonal box = (0 0 0) to (4.06 4.06 4.06)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.98e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.0800000000000001 y final 0 4.0800000000000001 z final 0 4.0800000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.08 4.06 4.06)
+  orthogonal box = (0 0 0) to (4.08 4.08 4.06)
+  orthogonal box = (0 0 0) to (4.08 4.08 4.08)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.14e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.0999999999999996 y final 0 4.0999999999999996 z final 0 4.0999999999999996 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.1 4.08 4.08)
+  orthogonal box = (0 0 0) to (4.1 4.1 4.08)
+  orthogonal box = (0 0 0) to (4.1 4.1 4.1)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.79e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.1200000000000001 y final 0 4.1200000000000001 z final 0 4.1200000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.12 4.1 4.1)
+  orthogonal box = (0 0 0) to (4.12 4.12 4.1)
+  orthogonal box = (0 0 0) to (4.12 4.12 4.12)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.08e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.1399999999999997 y final 0 4.1399999999999997 z final 0 4.1399999999999997 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.14 4.12 4.12)
+  orthogonal box = (0 0 0) to (4.14 4.14 4.12)
+  orthogonal box = (0 0 0) to (4.14 4.14 4.14)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.14e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.1600000000000001 y final 0 4.1600000000000001 z final 0 4.1600000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.16 4.14 4.14)
+  orthogonal box = (0 0 0) to (4.16 4.16 4.14)
+  orthogonal box = (0 0 0) to (4.16 4.16 4.16)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.98e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.1799999999999997 y final 0 4.1799999999999997 z final 0 4.1799999999999997 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.18 4.16 4.16)
+  orthogonal box = (0 0 0) to (4.18 4.18 4.16)
+  orthogonal box = (0 0 0) to (4.18 4.18 4.18)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.1e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.2000000000000002 y final 0 4.2000000000000002 z final 0 4.2000000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.2 4.18 4.18)
+  orthogonal box = (0 0 0) to (4.2 4.2 4.18)
+  orthogonal box = (0 0 0) to (4.2 4.2 4.2)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.04e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.2199999999999998 y final 0 4.2199999999999998 z final 0 4.2199999999999998 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.22 4.2 4.2)
+  orthogonal box = (0 0 0) to (4.22 4.22 4.2)
+  orthogonal box = (0 0 0) to (4.22 4.22 4.22)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.78e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.2400000000000002 y final 0 4.2400000000000002 z final 0 4.2400000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.24 4.22 4.22)
+  orthogonal box = (0 0 0) to (4.24 4.24 4.22)
+  orthogonal box = (0 0 0) to (4.24 4.24 4.24)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.17e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.2599999999999998 y final 0 4.2599999999999998 z final 0 4.2599999999999998 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.26 4.24 4.24)
+  orthogonal box = (0 0 0) to (4.26 4.26 4.24)
+  orthogonal box = (0 0 0) to (4.26 4.26 4.26)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.94e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.2800000000000002 y final 0 4.2800000000000002 z final 0 4.2800000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.28 4.26 4.26)
+  orthogonal box = (0 0 0) to (4.28 4.28 4.26)
+  orthogonal box = (0 0 0) to (4.28 4.28 4.28)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.016851037  
+Loop time of 5.15e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.2999999999999998 y final 0 4.2999999999999998 z final 0 4.2999999999999998 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.3 4.28 4.28)
+  orthogonal box = (0 0 0) to (4.3 4.3 4.28)
+  orthogonal box = (0 0 0) to (4.3 4.3 4.3)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.3200000000000003 y final 0 4.3200000000000003 z final 0 4.3200000000000003 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.32 4.3 4.3)
+  orthogonal box = (0 0 0) to (4.32 4.32 4.3)
+  orthogonal box = (0 0 0) to (4.32 4.32 4.32)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.88e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.3399999999999999 y final 0 4.3399999999999999 z final 0 4.3399999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.34 4.32 4.32)
+  orthogonal box = (0 0 0) to (4.34 4.34 4.32)
+  orthogonal box = (0 0 0) to (4.34 4.34 4.34)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.3600000000000003 y final 0 4.3600000000000003 z final 0 4.3600000000000003 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.36 4.34 4.34)
+  orthogonal box = (0 0 0) to (4.36 4.36 4.34)
+  orthogonal box = (0 0 0) to (4.36 4.36 4.36)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.04e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.3799999999999999 y final 0 4.3799999999999999 z final 0 4.3799999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.38 4.36 4.36)
+  orthogonal box = (0 0 0) to (4.38 4.38 4.36)
+  orthogonal box = (0 0 0) to (4.38 4.38 4.38)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.11e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.4000000000000004 y final 0 4.4000000000000004 z final 0 4.4000000000000004 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.4 4.38 4.38)
+  orthogonal box = (0 0 0) to (4.4 4.4 4.38)
+  orthogonal box = (0 0 0) to (4.4 4.4 4.4)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.96e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.4199999999999999 y final 0 4.4199999999999999 z final 0 4.4199999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.42 4.4 4.4)
+  orthogonal box = (0 0 0) to (4.42 4.42 4.4)
+  orthogonal box = (0 0 0) to (4.42 4.42 4.42)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.38e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.4400000000000004 y final 0 4.4400000000000004 z final 0 4.4400000000000004 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.44 4.42 4.42)
+  orthogonal box = (0 0 0) to (4.44 4.44 4.42)
+  orthogonal box = (0 0 0) to (4.44 4.44 4.44)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.01e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.46 y final 0 4.46 z final 0 4.46 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.46 4.44 4.44)
+  orthogonal box = (0 0 0) to (4.46 4.46 4.44)
+  orthogonal box = (0 0 0) to (4.46 4.46 4.46)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.87e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.4800000000000004 y final 0 4.4800000000000004 z final 0 4.4800000000000004 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.48 4.46 4.46)
+  orthogonal box = (0 0 0) to (4.48 4.48 4.46)
+  orthogonal box = (0 0 0) to (4.48 4.48 4.48)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+WARNING: Inconsistent image flags (src/domain.cpp:1051)
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.2e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.5 y final 0 4.5 z final 0 4.5 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.5 4.48 4.48)
+  orthogonal box = (0 0 0) to (4.5 4.5 4.48)
+  orthogonal box = (0 0 0) to (4.5 4.5 4.5)
+run 0 pre yes post no
+WARNING: No fixes with time integration, atoms won't move (src/verlet.cpp:60)
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+WARNING: Too many warnings: 101 vs 100. All future warnings will be suppressed (src/thermo.cpp:478)
+         0  -0.010194419  
+Loop time of 5.39e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.5199999999999996 y final 0 4.5199999999999996 z final 0 4.5199999999999996 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.52 4.5 4.5)
+  orthogonal box = (0 0 0) to (4.52 4.52 4.5)
+  orthogonal box = (0 0 0) to (4.52 4.52 4.52)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.067722097  
+Loop time of 5.83e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.54 y final 0 4.54 z final 0 4.54 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.54 4.52 4.52)
+  orthogonal box = (0 0 0) to (4.54 4.54 4.52)
+  orthogonal box = (0 0 0) to (4.54 4.54 4.54)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.17e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.5600000000000005 y final 0 4.5600000000000005 z final 0 4.5600000000000005 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.56 4.54 4.54)
+  orthogonal box = (0 0 0) to (4.56 4.56 4.54)
+  orthogonal box = (0 0 0) to (4.56 4.56 4.56)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.94e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.5800000000000001 y final 0 4.5800000000000001 z final 0 4.5800000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.58 4.56 4.56)
+  orthogonal box = (0 0 0) to (4.58 4.58 4.56)
+  orthogonal box = (0 0 0) to (4.58 4.58 4.58)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.04e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.5999999999999996 y final 0 4.5999999999999996 z final 0 4.5999999999999996 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.6 4.58 4.58)
+  orthogonal box = (0 0 0) to (4.6 4.6 4.58)
+  orthogonal box = (0 0 0) to (4.6 4.6 4.6)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.21e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.6200000000000001 y final 0 4.6200000000000001 z final 0 4.6200000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.62 4.6 4.6)
+  orthogonal box = (0 0 0) to (4.62 4.62 4.6)
+  orthogonal box = (0 0 0) to (4.62 4.62 4.62)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.27e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.6400000000000006 y final 0 4.6400000000000006 z final 0 4.6400000000000006 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.64 4.62 4.62)
+  orthogonal box = (0 0 0) to (4.64 4.64 4.62)
+  orthogonal box = (0 0 0) to (4.64 4.64 4.64)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.06e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.6600000000000001 y final 0 4.6600000000000001 z final 0 4.6600000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.66 4.64 4.64)
+  orthogonal box = (0 0 0) to (4.66 4.66 4.64)
+  orthogonal box = (0 0 0) to (4.66 4.66 4.66)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.89e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.6799999999999997 y final 0 4.6799999999999997 z final 0 4.6799999999999997 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.68 4.66 4.66)
+  orthogonal box = (0 0 0) to (4.68 4.68 4.66)
+  orthogonal box = (0 0 0) to (4.68 4.68 4.68)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.36e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.7000000000000002 y final 0 4.7000000000000002 z final 0 4.7000000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.7 4.68 4.68)
+  orthogonal box = (0 0 0) to (4.7 4.7 4.68)
+  orthogonal box = (0 0 0) to (4.7 4.7 4.7)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.22e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.7199999999999998 y final 0 4.7199999999999998 z final 0 4.7199999999999998 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.72 4.7 4.7)
+  orthogonal box = (0 0 0) to (4.72 4.72 4.7)
+  orthogonal box = (0 0 0) to (4.72 4.72 4.72)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.073963456  
+Loop time of 5.34e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.7400000000000002 y final 0 4.7400000000000002 z final 0 4.7400000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.74 4.72 4.72)
+  orthogonal box = (0 0 0) to (4.74 4.74 4.72)
+  orthogonal box = (0 0 0) to (4.74 4.74 4.74)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.34e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.7599999999999998 y final 0 4.7599999999999998 z final 0 4.7599999999999998 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.76 4.74 4.74)
+  orthogonal box = (0 0 0) to (4.76 4.76 4.74)
+  orthogonal box = (0 0 0) to (4.76 4.76 4.76)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.04e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.7800000000000002 y final 0 4.7800000000000002 z final 0 4.7800000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.78 4.76 4.76)
+  orthogonal box = (0 0 0) to (4.78 4.78 4.76)
+  orthogonal box = (0 0 0) to (4.78 4.78 4.78)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.03e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.7999999999999998 y final 0 4.7999999999999998 z final 0 4.7999999999999998 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.8 4.78 4.78)
+  orthogonal box = (0 0 0) to (4.8 4.8 4.78)
+  orthogonal box = (0 0 0) to (4.8 4.8 4.8)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.17e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.8200000000000003 y final 0 4.8200000000000003 z final 0 4.8200000000000003 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.82 4.8 4.8)
+  orthogonal box = (0 0 0) to (4.82 4.82 4.8)
+  orthogonal box = (0 0 0) to (4.82 4.82 4.82)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.08e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.8399999999999999 y final 0 4.8399999999999999 z final 0 4.8399999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.84 4.82 4.82)
+  orthogonal box = (0 0 0) to (4.84 4.84 4.82)
+  orthogonal box = (0 0 0) to (4.84 4.84 4.84)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.14e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.8600000000000003 y final 0 4.8600000000000003 z final 0 4.8600000000000003 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.86 4.84 4.84)
+  orthogonal box = (0 0 0) to (4.86 4.86 4.84)
+  orthogonal box = (0 0 0) to (4.86 4.86 4.86)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.96e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.8799999999999999 y final 0 4.8799999999999999 z final 0 4.8799999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.88 4.86 4.86)
+  orthogonal box = (0 0 0) to (4.88 4.88 4.86)
+  orthogonal box = (0 0 0) to (4.88 4.88 4.88)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.12e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.9000000000000004 y final 0 4.9000000000000004 z final 0 4.9000000000000004 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.9 4.88 4.88)
+  orthogonal box = (0 0 0) to (4.9 4.9 4.88)
+  orthogonal box = (0 0 0) to (4.9 4.9 4.9)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.98e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.9199999999999999 y final 0 4.9199999999999999 z final 0 4.9199999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.92 4.9 4.9)
+  orthogonal box = (0 0 0) to (4.92 4.92 4.9)
+  orthogonal box = (0 0 0) to (4.92 4.92 4.92)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.21e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.9399999999999995 y final 0 4.9399999999999995 z final 0 4.9399999999999995 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.94 4.92 4.92)
+  orthogonal box = (0 0 0) to (4.94 4.94 4.92)
+  orthogonal box = (0 0 0) to (4.94 4.94 4.94)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.15e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.96 y final 0 4.96 z final 0 4.96 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.96 4.94 4.94)
+  orthogonal box = (0 0 0) to (4.96 4.96 4.94)
+  orthogonal box = (0 0 0) to (4.96 4.96 4.96)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.13e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 4.9800000000000004 y final 0 4.9800000000000004 z final 0 4.9800000000000004 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (4.98 4.96 4.96)
+  orthogonal box = (0 0 0) to (4.98 4.98 4.96)
+  orthogonal box = (0 0 0) to (4.98 4.98 4.98)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.32e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5 y final 0 5 z final 0 5 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5 4.98 4.98)
+  orthogonal box = (0 0 0) to (5 5 4.98)
+  orthogonal box = (0 0 0) to (5 5 5)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.06e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.0199999999999996 y final 0 5.0199999999999996 z final 0 5.0199999999999996 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.02 5 5)
+  orthogonal box = (0 0 0) to (5.02 5.02 5)
+  orthogonal box = (0 0 0) to (5.02 5.02 5.02)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.1e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.04 y final 0 5.04 z final 0 5.04 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.04 5.02 5.02)
+  orthogonal box = (0 0 0) to (5.04 5.04 5.02)
+  orthogonal box = (0 0 0) to (5.04 5.04 5.04)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.15e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.0600000000000005 y final 0 5.0600000000000005 z final 0 5.0600000000000005 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.06 5.04 5.04)
+  orthogonal box = (0 0 0) to (5.06 5.06 5.04)
+  orthogonal box = (0 0 0) to (5.06 5.06 5.06)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.21e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.0800000000000001 y final 0 5.0800000000000001 z final 0 5.0800000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.08 5.06 5.06)
+  orthogonal box = (0 0 0) to (5.08 5.08 5.06)
+  orthogonal box = (0 0 0) to (5.08 5.08 5.08)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.79e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.0999999999999996 y final 0 5.0999999999999996 z final 0 5.0999999999999996 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.1 5.08 5.08)
+  orthogonal box = (0 0 0) to (5.1 5.1 5.08)
+  orthogonal box = (0 0 0) to (5.1 5.1 5.1)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.06e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.1200000000000001 y final 0 5.1200000000000001 z final 0 5.1200000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.12 5.1 5.1)
+  orthogonal box = (0 0 0) to (5.12 5.12 5.1)
+  orthogonal box = (0 0 0) to (5.12 5.12 5.12)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.08e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.1400000000000006 y final 0 5.1400000000000006 z final 0 5.1400000000000006 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.14 5.12 5.12)
+  orthogonal box = (0 0 0) to (5.14 5.14 5.12)
+  orthogonal box = (0 0 0) to (5.14 5.14 5.14)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.4e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.1600000000000001 y final 0 5.1600000000000001 z final 0 5.1600000000000001 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.16 5.14 5.14)
+  orthogonal box = (0 0 0) to (5.16 5.16 5.14)
+  orthogonal box = (0 0 0) to (5.16 5.16 5.16)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 6.08e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.1799999999999997 y final 0 5.1799999999999997 z final 0 5.1799999999999997 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.18 5.16 5.16)
+  orthogonal box = (0 0 0) to (5.18 5.18 5.16)
+  orthogonal box = (0 0 0) to (5.18 5.18 5.18)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.12e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.2000000000000002 y final 0 5.2000000000000002 z final 0 5.2000000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.2 5.18 5.18)
+  orthogonal box = (0 0 0) to (5.2 5.2 5.18)
+  orthogonal box = (0 0 0) to (5.2 5.2 5.2)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.19e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.2199999999999998 y final 0 5.2199999999999998 z final 0 5.2199999999999998 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.22 5.2 5.2)
+  orthogonal box = (0 0 0) to (5.22 5.22 5.2)
+  orthogonal box = (0 0 0) to (5.22 5.22 5.22)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.14e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.2400000000000002 y final 0 5.2400000000000002 z final 0 5.2400000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.24 5.22 5.22)
+  orthogonal box = (0 0 0) to (5.24 5.24 5.22)
+  orthogonal box = (0 0 0) to (5.24 5.24 5.24)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.1e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.2599999999999998 y final 0 5.2599999999999998 z final 0 5.2599999999999998 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.26 5.24 5.24)
+  orthogonal box = (0 0 0) to (5.26 5.26 5.24)
+  orthogonal box = (0 0 0) to (5.26 5.26 5.26)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.27e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.2800000000000002 y final 0 5.2800000000000002 z final 0 5.2800000000000002 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.28 5.26 5.26)
+  orthogonal box = (0 0 0) to (5.28 5.28 5.26)
+  orthogonal box = (0 0 0) to (5.28 5.28 5.28)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.96e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.2999999999999998 y final 0 5.2999999999999998 z final 0 5.2999999999999998 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.3 5.28 5.28)
+  orthogonal box = (0 0 0) to (5.3 5.3 5.28)
+  orthogonal box = (0 0 0) to (5.3 5.3 5.3)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.14e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.3200000000000003 y final 0 5.3200000000000003 z final 0 5.3200000000000003 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.32 5.3 5.3)
+  orthogonal box = (0 0 0) to (5.32 5.32 5.3)
+  orthogonal box = (0 0 0) to (5.32 5.32 5.32)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.91e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.3399999999999999 y final 0 5.3399999999999999 z final 0 5.3399999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.34 5.32 5.32)
+  orthogonal box = (0 0 0) to (5.34 5.34 5.32)
+  orthogonal box = (0 0 0) to (5.34 5.34 5.34)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.07e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.3600000000000003 y final 0 5.3600000000000003 z final 0 5.3600000000000003 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.36 5.34 5.34)
+  orthogonal box = (0 0 0) to (5.36 5.36 5.34)
+  orthogonal box = (0 0 0) to (5.36 5.36 5.36)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.99e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.3799999999999999 y final 0 5.3799999999999999 z final 0 5.3799999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.38 5.36 5.36)
+  orthogonal box = (0 0 0) to (5.38 5.38 5.36)
+  orthogonal box = (0 0 0) to (5.38 5.38 5.38)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.02e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.4000000000000004 y final 0 5.4000000000000004 z final 0 5.4000000000000004 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.4 5.38 5.38)
+  orthogonal box = (0 0 0) to (5.4 5.4 5.38)
+  orthogonal box = (0 0 0) to (5.4 5.4 5.4)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.7e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.4199999999999999 y final 0 5.4199999999999999 z final 0 5.4199999999999999 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.42 5.4 5.4)
+  orthogonal box = (0 0 0) to (5.42 5.42 5.4)
+  orthogonal box = (0 0 0) to (5.42 5.42 5.42)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.29e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.4399999999999995 y final 0 5.4399999999999995 z final 0 5.4399999999999995 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.44 5.42 5.42)
+  orthogonal box = (0 0 0) to (5.44 5.44 5.42)
+  orthogonal box = (0 0 0) to (5.44 5.44 5.44)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.18e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.46 y final 0 5.46 z final 0 5.46 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.46 5.44 5.44)
+  orthogonal box = (0 0 0) to (5.46 5.46 5.44)
+  orthogonal box = (0 0 0) to (5.46 5.46 5.46)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 4.93e-07 on 1 procs for 0 steps with 12 atoms
+
+change_box all x final 0 5.4800000000000004 y final 0 5.4800000000000004 z final 0 5.4800000000000004 units box
+Changing box ...
+  orthogonal box = (0 0 0) to (5.48 5.46 5.46)
+  orthogonal box = (0 0 0) to (5.48 5.48 5.46)
+  orthogonal box = (0 0 0) to (5.48 5.48 5.48)
+run 0 pre yes post no
+Generated 0 of 66 mixed pair_coeff terms from geometric mixing rule
+Per MPI rank memory allocation (min/avg/max) = 6.057 | 6.057 | 6.057 Mbytes
+   Step         PotEng    
+         0  -0.010194419  
+Loop time of 5.1e-07 on 1 procs for 0 steps with 12 atoms
+
+Total wall time: 0:00:00

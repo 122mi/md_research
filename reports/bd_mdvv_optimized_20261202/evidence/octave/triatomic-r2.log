@@ -1,0 +1,26 @@
+triatomic-C1-COM1-NPT1-h0.008-r2-T240 step10000/32500 elapsed51.94
+triatomic-C1-COM1-NPT1-h0.008-r2-T240 step20000/32500 elapsed104.72
+triatomic-C1-COM1-NPT1-h0.008-r2-T240 step30000/32500 elapsed157.37
+COMPLETE triatomic-C1-COM1-NPT1-h0.008-r2-T240 samples6000 elapsed170.474
+triatomic-C1-COM1-NPT1-h0.004-r2-T240 step10000/65000 elapsed48.42
+triatomic-C1-COM1-NPT1-h0.004-r2-T240 step20000/65000 elapsed97.32
+triatomic-C1-COM1-NPT1-h0.004-r2-T240 step30000/65000 elapsed145.95
+triatomic-C1-COM1-NPT1-h0.004-r2-T240 step40000/65000 elapsed194.92
+triatomic-C1-COM1-NPT1-h0.004-r2-T240 step50000/65000 elapsed243.91
+triatomic-C1-COM1-NPT1-h0.004-r2-T240 step60000/65000 elapsed293.91
+COMPLETE triatomic-C1-COM1-NPT1-h0.004-r2-T240 samples6000 elapsed318.778
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step10000/130000 elapsed47.05
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step20000/130000 elapsed94.47
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step30000/130000 elapsed142.32
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step40000/130000 elapsed189.59
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step50000/130000 elapsed236.64
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step60000/130000 elapsed284.25
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step70000/130000 elapsed332.18
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step80000/130000 elapsed379.36
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step90000/130000 elapsed426.43
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step100000/130000 elapsed474.21
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step110000/130000 elapsed522.08
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step120000/130000 elapsed570.00
+triatomic-C1-COM1-NPT1-h0.002-r2-T240 step130000/130000 elapsed618.36
+COMPLETE triatomic-C1-COM1-NPT1-h0.002-r2-T240 samples6000 elapsed618.369
+error: ignoring const execution_exception& while preparing to exit

@@ -1,0 +1,472 @@
+{
+  "schema_version": "1.0",
+  "profile": "integrator",
+  "requirement": "保留旧目录，在欠阻尼physical q/v和md-vv/OU方向上优化，交付新报告/前处理/实际MATLAB及逐模块/组合/性能证据",
+  "deliverables": [
+    {
+      "requirement": "保留旧目录，在欠阻尼physical q/v和md-vv/OU方向上优化，交付新报告/前处理/实际MATLAB及逐模块/组合/性能证据",
+      "overall_verdict": "PASS",
+      "summary": "已逐项阅读证据；仅表示本明确参考范围可供复核，生产/全局边界/MathWorks等限制保留",
+      "checks": [
+        {
+          "id": "C01",
+          "item": "version, scope, user/source identity",
+          "category": "algorithm",
+          "severity": "Warning",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/scope.md",
+              "locator": "version, scope, user/source identity"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "C02",
+          "item": "input table; units/control/physical calibration",
+          "category": "algorithm",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/preprocessing.md",
+              "locator": "input table; units/control/physical calibration"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "C03",
+          "item": "primary passages and original-source paths",
+          "category": "algorithm",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/literature-review.md",
+              "locator": "primary passages and original-source paths"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "A01",
+          "item": "continuous target, tangent OU, constrained VV, explicit NPT measure and test potential",
+          "category": "algorithm",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/solution-report.md",
+              "locator": "continuous target, tangent OU, constrained VV, explicit NPT measure and test potential"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "A02",
+          "item": "timestep limits, constraints, pressure/PBC coupling",
+          "category": "algorithm",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/solution-report.md",
+              "locator": "timestep limits, constraints, pressure/PBC coupling"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "A03",
+          "item": "ordered complete transaction and ownership",
+          "category": "algorithm",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/module-flow.md",
+              "locator": "ordered complete transaction and ownership"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "A04",
+          "item": "candidate definitions, feasible scope and actual costs",
+          "category": "algorithm",
+          "severity": "Warning",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/module-selection.md",
+              "locator": "candidate definitions, feasible scope and actual costs"
+            }
+          ],
+          "fix": ""
+        }
+      ],
+      "blocker_count": 0,
+      "warning_count": 0,
+      "deliverable": "algorithm"
+    },
+    {
+      "requirement": "保留旧目录，在欠阻尼physical q/v和md-vv/OU方向上优化，交付新报告/前处理/实际MATLAB及逐模块/组合/性能证据",
+      "overall_verdict": "PASS",
+      "summary": "已逐项阅读证据；仅表示本明确参考范围可供复核，生产/全局边界/MathWorks等限制保留",
+      "checks": [
+        {
+          "id": "C01",
+          "item": "version, scope, user/source identity",
+          "category": "preprocessing",
+          "severity": "Warning",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/scope.md",
+              "locator": "version, scope, user/source identity"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "C02",
+          "item": "input table; units/control/physical calibration",
+          "category": "preprocessing",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/preprocessing.md",
+              "locator": "input table; units/control/physical calibration"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "C03",
+          "item": "primary passages and original-source paths",
+          "category": "preprocessing",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/literature-review.md",
+              "locator": "primary passages and original-source paths"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "P01",
+          "item": "input/group map and runnable fixture",
+          "category": "preprocessing",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/preprocessing.md",
+              "locator": "input/group map and runnable fixture"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "P02",
+          "item": "all actual scalar/topology/potential controls and rejection",
+          "category": "preprocessing",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/preprocessing.md",
+              "locator": "all actual scalar/topology/potential controls and rejection"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "P03",
+          "item": "LAMMPS/GROMACS scope and unit/control/physical mapping",
+          "category": "preprocessing",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/preprocessing.md",
+              "locator": "LAMMPS/GROMACS scope and unit/control/physical mapping"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "P04",
+          "item": "actual runnable example output",
+          "category": "preprocessing",
+          "severity": "Warning",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/evidence/octave/preprocessing-example.log",
+              "locator": "actual runnable example output"
+            }
+          ],
+          "fix": ""
+        }
+      ],
+      "blocker_count": 0,
+      "warning_count": 0,
+      "deliverable": "preprocessing"
+    },
+    {
+      "requirement": "保留旧目录，在欠阻尼physical q/v和md-vv/OU方向上优化，交付新报告/前处理/实际MATLAB及逐模块/组合/性能证据",
+      "overall_verdict": "PASS",
+      "summary": "已逐项阅读证据；仅表示本明确参考范围可供复核，生产/全局边界/MathWorks等限制保留",
+      "checks": [
+        {
+          "id": "C01",
+          "item": "version, scope, user/source identity",
+          "category": "matlab",
+          "severity": "Warning",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/scope.md",
+              "locator": "version, scope, user/source identity"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "C02",
+          "item": "input table; units/control/physical calibration",
+          "category": "matlab",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/preprocessing.md",
+              "locator": "input table; units/control/physical calibration"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "C03",
+          "item": "primary passages and original-source paths",
+          "category": "matlab",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/literature-review.md",
+              "locator": "primary passages and original-source paths"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "M01",
+          "item": "direct .m module execution; exit record in final-execution-status.json",
+          "category": "matlab",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/evidence/octave/modules-final.log",
+              "locator": "direct .m module execution; exit record in final-execution-status.json"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "M02",
+          "item": "nonconstant force, input rejection, finite state and failure transaction",
+          "category": "matlab",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/evidence/octave/modules-final.log",
+              "locator": "nonconstant force, input rejection, finite state and failure transaction"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "M03",
+          "item": "current final code full-flow replay; source branch proof; see verification matrix",
+          "category": "matlab",
+          "severity": "Blocker",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/evidence/octave/final-source-replay.json",
+              "locator": "current final code full-flow replay; source branch proof; see verification matrix"
+            }
+          ],
+          "fix": ""
+        },
+        {
+          "id": "M04",
+          "item": "physical state/time layers and MathWorks/Octave distinction",
+          "category": "matlab",
+          "severity": "Warning",
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "reports/bd_mdvv_optimized_20261202/preprocessing.md",
+              "locator": "physical state/time layers and MathWorks/Octave distinction"
+            }
+          ],
+          "fix": ""
+        }
+      ],
+      "blocker_count": 0,
+      "warning_count": 0,
+      "deliverable": "matlab"
+    }
+  ],
+  "summary": {
+    "requirement": "保留旧目录，在欠阻尼physical q/v和md-vv/OU方向上优化，交付新报告/前处理/实际MATLAB及逐模块/组合/性能证据",
+    "overall_verdict": "PASS",
+    "summary": "已逐项阅读证据；仅表示本明确参考范围可供复核，生产/全局边界/MathWorks等限制保留",
+    "checks": [
+      {
+        "id": "X01",
+        "item": "three independent extraction inventories and source requirement fidelity",
+        "category": "summary",
+        "severity": "Blocker",
+        "status": "pass",
+        "evidence": [
+          {
+            "path": "reports/bd_mdvv_optimized_20261202/consistency-review.md",
+            "locator": "three independent extraction inventories and source requirement fidelity"
+          }
+        ],
+        "fix": ""
+      },
+      {
+        "id": "X02",
+        "item": "parameters/units/topology/RNG/cadence cross check",
+        "category": "summary",
+        "severity": "Blocker",
+        "status": "pass",
+        "evidence": [
+          {
+            "path": "reports/bd_mdvv_optimized_20261202/consistency-review.md",
+            "locator": "parameters/units/topology/RNG/cadence cross check"
+          }
+        ],
+        "fix": ""
+      },
+      {
+        "id": "L01",
+        "item": "catalog mapping, complete loop, q/v ownership",
+        "category": "summary",
+        "severity": "Blocker",
+        "status": "pass",
+        "evidence": [
+          {
+            "path": "reports/bd_mdvv_optimized_20261202/module-flow.md",
+            "locator": "catalog mapping, complete loop, q/v ownership"
+          }
+        ],
+        "fix": ""
+      },
+      {
+        "id": "L02",
+        "item": "shared geometry/noise/angle target and joint tests",
+        "category": "summary",
+        "severity": "Blocker",
+        "status": "pass",
+        "evidence": [
+          {
+            "path": "reports/bd_mdvv_optimized_20261202/verification.md",
+            "locator": "shared geometry/noise/angle target and joint tests"
+          }
+        ],
+        "fix": ""
+      },
+      {
+        "id": "L03",
+        "item": "all forces same frequency, no genuine MTS implemented",
+        "category": "summary",
+        "severity": "Blocker",
+        "status": "pass",
+        "evidence": [
+          {
+            "path": "reports/bd_mdvv_optimized_20261202/module-flow.md",
+            "locator": "all forces same frequency, no genuine MTS implemented"
+          }
+        ],
+        "fix": ""
+      },
+      {
+        "id": "L04",
+        "item": "physical K/W/Wc versus volume-work Wmol/Pb, all off-diagonals",
+        "category": "summary",
+        "severity": "Blocker",
+        "status": "pass",
+        "evidence": [
+          {
+            "path": "reports/bd_mdvv_optimized_20261202/solution-report.md",
+            "locator": "physical K/W/Wc versus volume-work Wmol/Pb, all off-diagonals"
+          }
+        ],
+        "fix": ""
+      },
+      {
+        "id": "L05",
+        "item": "COM/gauge/measure/PBC/SCR interactions and explicit limits",
+        "category": "summary",
+        "severity": "Blocker",
+        "status": "pass",
+        "evidence": [
+          {
+            "path": "reports/bd_mdvv_optimized_20261202/solution-report.md",
+            "locator": "COM/gauge/measure/PBC/SCR interactions and explicit limits"
+          }
+        ],
+        "fix": ""
+      },
+      {
+        "id": "V01",
+        "item": "module matrix, fresh direct code, native/independent ensemble scopes and final results",
+        "category": "summary",
+        "severity": "Blocker",
+        "status": "pass",
+        "evidence": [
+          {
+            "path": "reports/bd_mdvv_optimized_20261202/verification.md",
+            "locator": "module matrix, fresh direct code, native/independent ensemble scopes and final results"
+          }
+        ],
+        "fix": ""
+      },
+      {
+        "id": "V02",
+        "item": "five-repeat fixed-cadence candidates; engineering results in final-summary.json",
+        "category": "summary",
+        "severity": "Blocker",
+        "status": "pass",
+        "evidence": [
+          {
+            "path": "reports/bd_mdvv_optimized_20261202/evidence/octave/benchmark-revision.json",
+            "locator": "five-repeat fixed-cadence candidates; engineering results in final-summary.json"
+          }
+        ],
+        "fix": ""
+      }
+    ],
+    "blocker_count": 0,
+    "warning_count": 0,
+    "cross_consistency": {
+      "energy_term_inventory_consistent": true,
+      "algorithm_inventory_consistent": true,
+      "parameters_units_consistent": true,
+      "notes": "consistency-review.md independently extracts all three views and audits current confirmed physical goal; no added thermostat potential; limits remain explicit"
+    }
+  }
+}

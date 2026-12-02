@@ -1,0 +1,5 @@
+combo-C0-COM0-NPT0 block20/tau21.92 adj0.3429 SEratio1.369 adequate1
+error: horizontal dimensions mismatch (2x1 vs 1x1)
+error: called from
+    audit_sampling at line 12 column 22
+error: ignoring const execution_exception& while preparing to exit

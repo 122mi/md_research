@@ -1,0 +1,12 @@
+         0         0   74.2141
+         0    1.0000   74.2141
+    1.0000         0   73.6482
+    1.0000    1.0000   73.6482
+error: Current LJ box is invalid or shorter than twice cutoff
+error: called from
+    bd_force at line 11 column 5
+    bd_refresh at line 3 column 39
+    bd_pressure at line 31 column 8
+    bd_propagate at line 9 column 24
+    bd_step at line 6 column 8
+error: ignoring const execution_exception& while preparing to exit

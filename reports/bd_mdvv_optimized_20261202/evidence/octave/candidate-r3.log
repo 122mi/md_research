@@ -1,0 +1,54 @@
+merged-combo-C0-COM0-NPT0-h0.004-r3-T240 step10000/65000 elapsed9.57
+merged-combo-C0-COM0-NPT0-h0.004-r3-T240 step20000/65000 elapsed19.40
+merged-combo-C0-COM0-NPT0-h0.004-r3-T240 step30000/65000 elapsed29.10
+merged-combo-C0-COM0-NPT0-h0.004-r3-T240 step40000/65000 elapsed39.02
+merged-combo-C0-COM0-NPT0-h0.004-r3-T240 step50000/65000 elapsed48.76
+merged-combo-C0-COM0-NPT0-h0.004-r3-T240 step60000/65000 elapsed58.50
+COMPLETE merged-combo-C0-COM0-NPT0-h0.004-r3-T240 samples6000 elapsed63.511
+merged-combo-C0-COM0-NPT1-h0.004-r3-T240 step10000/65000 elapsed20.74
+merged-combo-C0-COM0-NPT1-h0.004-r3-T240 step20000/65000 elapsed41.82
+merged-combo-C0-COM0-NPT1-h0.004-r3-T240 step30000/65000 elapsed62.53
+merged-combo-C0-COM0-NPT1-h0.004-r3-T240 step40000/65000 elapsed83.35
+merged-combo-C0-COM0-NPT1-h0.004-r3-T240 step50000/65000 elapsed104.33
+merged-combo-C0-COM0-NPT1-h0.004-r3-T240 step60000/65000 elapsed125.35
+COMPLETE merged-combo-C0-COM0-NPT1-h0.004-r3-T240 samples6000 elapsed135.664
+merged-combo-C0-COM1-NPT0-h0.004-r3-T240 step10000/65000 elapsed10.61
+merged-combo-C0-COM1-NPT0-h0.004-r3-T240 step20000/65000 elapsed20.89
+merged-combo-C0-COM1-NPT0-h0.004-r3-T240 step30000/65000 elapsed31.03
+merged-combo-C0-COM1-NPT0-h0.004-r3-T240 step40000/65000 elapsed41.12
+merged-combo-C0-COM1-NPT0-h0.004-r3-T240 step50000/65000 elapsed51.26
+merged-combo-C0-COM1-NPT0-h0.004-r3-T240 step60000/65000 elapsed61.37
+COMPLETE merged-combo-C0-COM1-NPT0-h0.004-r3-T240 samples6000 elapsed66.405
+merged-combo-C0-COM1-NPT1-h0.004-r3-T240 step10000/65000 elapsed20.62
+merged-combo-C0-COM1-NPT1-h0.004-r3-T240 step20000/65000 elapsed41.43
+merged-combo-C0-COM1-NPT1-h0.004-r3-T240 step30000/65000 elapsed62.48
+merged-combo-C0-COM1-NPT1-h0.004-r3-T240 step40000/65000 elapsed83.51
+merged-combo-C0-COM1-NPT1-h0.004-r3-T240 step50000/65000 elapsed104.52
+merged-combo-C0-COM1-NPT1-h0.004-r3-T240 step60000/65000 elapsed125.71
+COMPLETE merged-combo-C0-COM1-NPT1-h0.004-r3-T240 samples6000 elapsed136.301
+merged-combo-C1-COM0-NPT0-h0.004-r3-T240 step10000/65000 elapsed16.34
+merged-combo-C1-COM0-NPT0-h0.004-r3-T240 step20000/65000 elapsed32.99
+merged-combo-C1-COM0-NPT0-h0.004-r3-T240 step30000/65000 elapsed49.63
+merged-combo-C1-COM0-NPT0-h0.004-r3-T240 step40000/65000 elapsed66.77
+merged-combo-C1-COM0-NPT0-h0.004-r3-T240 step50000/65000 elapsed83.71
+merged-combo-C1-COM0-NPT0-h0.004-r3-T240 step60000/65000 elapsed100.68
+COMPLETE merged-combo-C1-COM0-NPT0-h0.004-r3-T240 samples6000 elapsed109.264
+merged-combo-C1-COM0-NPT1-h0.004-r3-T240 step10000/65000 elapsed31.68
+merged-combo-C1-COM0-NPT1-h0.004-r3-T240 step20000/65000 elapsed63.65
+merged-combo-C1-COM0-NPT1-h0.004-r3-T240 step30000/65000 elapsed95.30
+merged-combo-C1-COM0-NPT1-h0.004-r3-T240 step40000/65000 elapsed127.11
+merged-combo-C1-COM0-NPT1-h0.004-r3-T240 step50000/65000 elapsed159.20
+merged-combo-C1-COM0-NPT1-h0.004-r3-T240 step60000/65000 elapsed190.76
+COMPLETE merged-combo-C1-COM0-NPT1-h0.004-r3-T240 samples6000 elapsed206.649
+merged-combo-C1-COM1-NPT0-h0.004-r3-T240 step10000/65000 elapsed16.69
+merged-combo-C1-COM1-NPT0-h0.004-r3-T240 step20000/65000 elapsed33.73
+merged-combo-C1-COM1-NPT0-h0.004-r3-T240 step30000/65000 elapsed50.88
+merged-combo-C1-COM1-NPT0-h0.004-r3-T240 step40000/65000 elapsed67.87
+merged-combo-C1-COM1-NPT0-h0.004-r3-T240 step50000/65000 elapsed84.96
+merged-combo-C1-COM1-NPT0-h0.004-r3-T240 step60000/65000 elapsed102.04
+error: Source changed during trajectory
+error: called from
+    assert at line 109 column 11
+    run_candidate at line 32 column 33
+    run_candidate_matrix at line 2 column 37
+error: ignoring const execution_exception& while preparing to exit

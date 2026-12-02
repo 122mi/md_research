@@ -1,0 +1,5 @@
+PASS explicit_pressure_measure
+PASS momentum_vs_measure
+PASS independent_recenter
+{"cases":[{"name":"explicit_pressure_measure","pass":true,"detail":{"unspecified_and_invalid_rejected":true}},{"name":"momentum_vs_measure","pass":true,"detail":{"full_nu":3,"quotient_nu":2,"same_noise_root_difference":0.00013416407864998739}},{"name":"independent_recenter","pass":true,"detail":{"momentum_and_coordinate_policy_independent":true}}],"failures":0}
+error: ignoring const execution_exception& while preparing to exit

@@ -1,0 +1,15 @@
+merged-combo-C1-COM1-NPT0-h0.004-r3-T240 step10000/65000 elapsed17.05
+merged-combo-C1-COM1-NPT0-h0.004-r3-T240 step20000/65000 elapsed34.57
+merged-combo-C1-COM1-NPT0-h0.004-r3-T240 step30000/65000 elapsed52.22
+merged-combo-C1-COM1-NPT0-h0.004-r3-T240 step40000/65000 elapsed69.84
+merged-combo-C1-COM1-NPT0-h0.004-r3-T240 step50000/65000 elapsed87.70
+merged-combo-C1-COM1-NPT0-h0.004-r3-T240 step60000/65000 elapsed105.18
+COMPLETE merged-combo-C1-COM1-NPT0-h0.004-r3-T240 samples6000 elapsed113.764
+merged-combo-C1-COM1-NPT1-h0.004-r3-T240 step10000/65000 elapsed31.51
+merged-combo-C1-COM1-NPT1-h0.004-r3-T240 step20000/65000 elapsed63.48
+merged-combo-C1-COM1-NPT1-h0.004-r3-T240 step30000/65000 elapsed95.56
+merged-combo-C1-COM1-NPT1-h0.004-r3-T240 step40000/65000 elapsed127.53
+merged-combo-C1-COM1-NPT1-h0.004-r3-T240 step50000/65000 elapsed159.61
+merged-combo-C1-COM1-NPT1-h0.004-r3-T240 step60000/65000 elapsed191.81
+COMPLETE merged-combo-C1-COM1-NPT1-h0.004-r3-T240 samples6000 elapsed207.860
+error: ignoring const execution_exception& while preparing to exit

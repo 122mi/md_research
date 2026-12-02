@@ -1,0 +1,31 @@
+PASS explicit_pressure_measure
+PASS momentum_vs_measure
+PASS independent_recenter
+PASS batch_endpoints_and_restart
+PASS projected_ou_semigroup
+PASS conditional_pressure_risk
+PASS sparse_constraint_and_cache_regression
+{"cases":[{"name":"explicit_pressure_measure","pass":true,"detail":{"unspecified_and_invalid_rejected":true}},{"name":"momentum_vs_measure","pass":true,"detail":{"full_nu":3,"quotient_nu":2,"same_noise_root_difference":0.00013416407864998739}},{"name":"independent_recenter","pass":true,"detail":{"momentum_and_coordinate_policy_independent":true}},{"name":"batch_endpoints_and_restart","pass":true,"detail":{"full_boundary_restart":true,"single_step_same_as_explicit":true,"batch_partition_changes_random_consumption":true}},{"name":"projected_ou_semigroup","pass":true,"detail":{"max_error":0}},{"name":"conditional_pressure_risk","pass":true,"detail":{"mu":7.95125,"sigma":0.31622776601683794,"xmin":7.940075062617481,"negative_root_probability":0,"log_negative_root_probability":-320.2570185533488,"invalid_probability":0.48590500970947015,"log_invalid_probability":-0.7217421274578186,"scope":"conditional negative-root/cutoff proposal risk"}},{"name":"sparse_constraint_and_cache_regression","pass":true,"detail":{"position_residual":0,"velocity_residual":0}}],"failures":0}
+PASS nonconstant_force_vv_refresh
+PASS mass_tangent_com_projection
+PASS shared_atom_shake_rattle
+PASS multi_box_images
+PASS force_energy_derivatives
+PASS molecular_virial_derivative
+PASS periodic_molecular_virial_images
+PASS constraint_stress_curvature
+PASS ou_covariance_and_caller_rng
+PASS projected_ou_mass_covariance
+PASS restart_and_stream_independence
+PASS reject_invalid_inputs
+PASS runtime_box_and_real_inputs
+PASS shake_failure_preserves_state
+PASS pressure_mapping_and_refresh
+PASS pressure_drift_and_failure
+PASS pressure_independent_increment_moments
+PASS floating_numeric_input_types
+PASS pressure_preserves_constraints_at_precision_boundary
+PASS reject_rng_seed_aliases
+PASS refresh_synchronizes_periodic_views
+{"integer_fractional_drift":1.1,"single_harmonic_q":0.4921875,"integer_box_after_pressure":[9.93322172549506,9.93322172549506,9.93322172549506],"pass":true}
+error: ignoring const execution_exception& while preparing to exit

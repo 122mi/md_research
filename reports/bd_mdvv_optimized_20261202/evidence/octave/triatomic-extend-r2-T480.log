@@ -1,0 +1,14 @@
+EXTEND triatomic-C1-COM1-NPT1-h0.008-r2-T480.mat 20000/30000 elapsed105.80
+COMPLETE EXTEND triatomic-C1-COM1-NPT1-h0.008-r2-T480.mat
+EXTEND triatomic-C1-COM1-NPT1-h0.004-r2-T480.mat 20000/60000 elapsed100.58
+EXTEND triatomic-C1-COM1-NPT1-h0.004-r2-T480.mat 40000/60000 elapsed199.97
+EXTEND triatomic-C1-COM1-NPT1-h0.004-r2-T480.mat 60000/60000 elapsed297.92
+COMPLETE EXTEND triatomic-C1-COM1-NPT1-h0.004-r2-T480.mat
+EXTEND triatomic-C1-COM1-NPT1-h0.002-r2-T480.mat 20000/120000 elapsed94.32
+EXTEND triatomic-C1-COM1-NPT1-h0.002-r2-T480.mat 40000/120000 elapsed189.38
+EXTEND triatomic-C1-COM1-NPT1-h0.002-r2-T480.mat 60000/120000 elapsed284.03
+EXTEND triatomic-C1-COM1-NPT1-h0.002-r2-T480.mat 80000/120000 elapsed378.73
+EXTEND triatomic-C1-COM1-NPT1-h0.002-r2-T480.mat 100000/120000 elapsed473.90
+EXTEND triatomic-C1-COM1-NPT1-h0.002-r2-T480.mat 120000/120000 elapsed568.25
+COMPLETE EXTEND triatomic-C1-COM1-NPT1-h0.002-r2-T480.mat
+error: ignoring const execution_exception& while preparing to exit

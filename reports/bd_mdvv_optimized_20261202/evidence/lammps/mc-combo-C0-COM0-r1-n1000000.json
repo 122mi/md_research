@@ -1,0 +1,33 @@
+{
+  "kind": "combo",
+  "C": 0,
+  "COM": 0,
+  "rep": 1,
+  "seed": 92000,
+  "steps": 1000000,
+  "warm": 20000,
+  "rows": 100000,
+  "domain_rejections": 0,
+  "min_volume": 11.713957660834392,
+  "accepted": [
+    483936,
+    417512,
+    0
+  ],
+  "attempts": [
+    510342,
+    509658,
+    0
+  ],
+  "elapsed": 168.68347215652466,
+  "source_hash": "b21d91fe07ef958bf66844ed749047e8e49c54c46a7ad71d55da3619f9d170d4",
+  "component": {
+    "samples": 100,
+    "max_scaled_energy_error": 9.88652162093011e-15,
+    "version": 20240829,
+    "role": "Independent MC energy component check; no dynamics copied"
+  },
+  "measure": "full V^G, physical momentum integrated independently",
+  "domain": "min(H)>2rc=2.0",
+  "reference_role": "independent Metropolis; LJ independently implemented and checked by native LAMMPS"
+}

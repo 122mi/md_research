@@ -1,0 +1,12 @@
+merged-combo-C0-COM0-NPT0 precision1 bounds0.01228 lim0.16 K0.3431/0.6
+merged-combo-C0-COM0-NPT1 precision1 bounds[4.273 0.0178] lim[7.235 0.16] K0.3024/0.6
+merged-combo-C0-COM1-NPT0 precision1 bounds0.02327 lim0.16 K0.4493/0.525
+merged-combo-C0-COM1-NPT1 precision1 bounds[4.052 0.01343] lim[7.235 0.16] K0.2913/0.525
+merged-combo-C1-COM0-NPT0 precision1 bounds0.07958 lim0.16 K0.3896/1
+merged-combo-C1-COM0-NPT1 precision1 bounds[5.602 0.03208] lim[7.255 0.16] K0.3858/1
+merged-combo-C1-COM1-NPT0 precision1 bounds0.02888 lim0.16 K0.4082/0.925
+error: Missing /data/users/lmj/md_research/reports/bd_mdvv_optimized_20261202/evidence/octave/merged-combo-C1-COM1-NPT1-h0.004-r3-T240.mat
+error: called from
+    assert at line 109 column 11
+    analyze_revision at line 10 column 75
+error: ignoring const execution_exception& while preparing to exit

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "profile": "integrator",
+  "requirement": "填写本次用户原始需求",
+  "deliverables": [
+    {"deliverable": "algorithm", "requirement": "填写", "overall_verdict": "FAIL", "summary": "未执行自检", "checks": [], "blocker_count": 0, "warning_count": 0},
+    {"deliverable": "preprocessing", "requirement": "填写", "overall_verdict": "FAIL", "summary": "未执行自检", "checks": [], "blocker_count": 0, "warning_count": 0},
+    {"deliverable": "matlab", "requirement": "填写", "overall_verdict": "FAIL", "summary": "未执行自检", "checks": [], "blocker_count": 0, "warning_count": 0}
+  ],
+  "summary": {
+    "overall_verdict": "FAIL",
+    "summary": "未执行三向一致性/循环兼容性/科学验收检查；空模板不能放行",
+    "checks": [],
+    "cross_consistency": {
+      "energy_term_inventory_consistent": null,
+      "algorithm_inventory_consistent": null,
+      "parameters_units_consistent": null,
+      "notes": "填写三份独立抽取清单的比较证据"
+    },
+    "blocker_count": 0,
+    "warning_count": 0
+  }
+}

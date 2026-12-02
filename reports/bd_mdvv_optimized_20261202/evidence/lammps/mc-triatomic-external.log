@@ -1,0 +1,12 @@
+mc-triatomic-C1-COM1-r1-n1000000 0 elapsed 0.0002536773681640625
+mc-triatomic-C1-COM1-r1-n1000000 100000 elapsed 14.95663332939148
+mc-triatomic-C1-COM1-r1-n1000000 200000 elapsed 29.994760274887085
+mc-triatomic-C1-COM1-r1-n1000000 300000 elapsed 45.43385076522827
+mc-triatomic-C1-COM1-r1-n1000000 400000 elapsed 60.87374687194824
+mc-triatomic-C1-COM1-r1-n1000000 500000 elapsed 76.2196843624115
+mc-triatomic-C1-COM1-r1-n1000000 600000 elapsed 91.09664273262024
+mc-triatomic-C1-COM1-r1-n1000000 700000 elapsed 105.9722249507904
+mc-triatomic-C1-COM1-r1-n1000000 800000 elapsed 120.78592205047607
+mc-triatomic-C1-COM1-r1-n1000000 900000 elapsed 135.51853799819946
+mc-triatomic-C1-COM1-r1-n1000000 1000000 elapsed 150.29080295562744
+COMPLETE mc-triatomic-C1-COM1-r1-n1000000 {'kind': 'triatomic', 'C': 1, 'COM': 1, 'rep': 1, 'seed': 97110, 'steps': 1000000, 'warm': 20000, 'rows': 100000, 'domain_rejections': 0, 'min_volume': 2.876148659540445, 'accepted': [326211, 293379, 277584], 'attempts': [340605, 338938, 340457], 'elapsed': 153.67306661605835, 'source_hash': 'b21d91fe07ef958bf66844ed749047e8e49c54c46a7ad71d55da3619f9d170d4', 'component': {'samples': 100, 'max_scaled_energy_error': 8.169518837668293e-16, 'version': 20240829, 'role': 'Independent MC energy component check; no dynamics copied'}, 'measure': 'full V^G, physical momentum integrated independently', 'domain': 'min(H)>2rc=1.2', 'reference_role': 'independent Metropolis; LJ independently implemented and checked by native LAMMPS'}

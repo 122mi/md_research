@@ -1,0 +1,21 @@
+{
+  "direct_mass_gram_log_error": 2.6645352591003757e-15,
+  "independent_angle_draws": 867123,
+  "analytic_moments": [
+    0.2899041364919344,
+    0.16200040260214962
+  ],
+  "measured_moments": [
+    0.2894656364089988,
+    0.16165832770557456
+  ],
+  "SE": [
+    0.0002996672845225526,
+    0.00025700823981710907
+  ],
+  "z_scores": [
+    1.4632898070079792,
+    1.3309880524394377
+  ],
+  "scope": "independent rigid metric; interacting angle target additionally includes exp(-U)"
+}

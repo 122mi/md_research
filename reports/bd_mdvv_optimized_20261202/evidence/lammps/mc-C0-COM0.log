@@ -1,0 +1,62 @@
+[1796190838.313618] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313652] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313656] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313658] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313660] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313662] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313664] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313665] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313667] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313669] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313671] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313673] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313675] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313677] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313679] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313680] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313682] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313684] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313686] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313688] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313690] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313692] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313694] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313695] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313697] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313699] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313701] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313703] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313705] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313707] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313709] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313710] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313716] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313718] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313720] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313722] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313724] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313725] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313727] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313729] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313731] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313733] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313735] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313737] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313739] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313740] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313742] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313744] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313746] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.313748] [iv-ydrvq735z4wuxjsd6ey2:7    :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796190838.316175] [iv-ydrvq735z4wuxjsd6ey2:7    :0]        mm_iface.c:705  UCX  ERROR Failed to auto-bind unix domain socket: Operation not permitted
+[1796190838.316277] [iv-ydrvq735z4wuxjsd6ey2:7    :0]      ucp_worker.c:1415 UCX  ERROR uct_iface_open(sysv/memory) failed: Input/output error
+Abort(675408399) on node 0: Fatal error in internal_Init_thread: Other MPI error, error stack:
+internal_Init_thread(71)......: MPI_Init_thread(argc=(nil), argv=(nil), required=3, provided=0x7ffded5617c8) failed
+MPII_Init_thread(282).........: 
+MPIR_init_comm_world(34)......: 
+MPIR_Comm_commit(794).........: 
+MPIR_Comm_commit_internal(579): 
+MPID_Comm_commit_pre_hook(151): 
+MPIDI_world_pre_init(669).....: 
+MPIDI_UCX_init_world(275).....: 
+init_worker(48)...............:  ucx function returned with failed status(ucx_init.c 48 init_worker Input/output error)

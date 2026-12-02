@@ -1,0 +1,27 @@
+FREE gh0.0175 boundary z0.7254 D_bias2.5521e-05
+FREE gh0.0175 twohalf z0.06703 D_bias2.5521e-05
+FREE gh0.0175 twohalf_merged z0.9027 D_bias2.5521e-05
+FREE gh0.1 boundary z0.5305 D_bias0.00083319
+FREE gh0.1 twohalf z0.2626 D_bias0.00083319
+FREE gh0.1 twohalf_merged z0.396 D_bias0.00083319
+FREE gh0.5 boundary z0.4123 D_bias0.020747
+FREE gh0.5 twohalf z0.1197 D_bias0.020747
+FREE gh0.5 twohalf_merged z1.321 D_bias0.020747
+FREE gh1 boundary z2.926 D_bias0.081977
+FREE gh1 twohalf z1.32 D_bias0.081977
+FREE gh1 twohalf_merged z0.2598 D_bias0.081977
+FREE gh2 boundary z1.089 D_bias0.31304
+FREE gh2 twohalf z0.2171 D_bias0.31304
+FREE gh2 twohalf_merged z2.056 D_bias0.31304
+HARM h0.1 boundary maxz0.8112 qbias0.00334448
+HARM h0.1 twohalf maxz0.9888 qbias0.00334448
+HARM h0.1 twohalf_merged maxz0.5662 qbias0.00334448
+HARM h0.05 boundary maxz1.709 qbias0.000834028
+HARM h0.05 twohalf maxz0.4783 qbias0.000834028
+HARM h0.05 twohalf_merged maxz1.678 qbias0.000834028
+HARM h0.025 boundary maxz1.907 qbias0.000208377
+HARM h0.025 twohalf maxz1.008 qbias0.000208377
+HARM h0.025 twohalf_merged maxz2.148 qbias0.000208377
+IDEAL full mean90.4943 target90 z1.648
+IDEAL translation_quotient mean80.4702 target80 z1.662
+error: ignoring const execution_exception& while preparing to exit

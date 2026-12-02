@@ -1,0 +1,11 @@
+combo-C0-COM0-NPT0 block20/tau21.92 adj0.3429 SEratio1.369 adequate1
+combo-C0-COM0-NPT1 block20/tau10.12 adj0.4585 SEratio1.221 adequate1
+combo-C0-COM1-NPT0 block20/tau23.35 adj0.3523 SEratio1.203 adequate1
+combo-C0-COM1-NPT1 block20/tau11.41 adj0.5436 SEratio1.271 adequate1
+combo-C1-COM0-NPT0 block20/tau25.05 adj0.3178 SEratio1.124 adequate1
+combo-C1-COM0-NPT1 block20/tau6.564 adj0.4752 SEratio1.215 adequate1
+combo-C1-COM1-NPT0 block20/tau23.58 adj0.471 SEratio1.143 adequate1
+combo-C1-COM1-NPT1 block20/tau8.965 adj0.3923 SEratio1.185 adequate1
+triatomic-h0.008 block20/tau22.29 adj0.5615 SEratio1.381 adequate1
+triatomic-h0.004 block20/tau25 adj0.5615 SEratio1.14 adequate1
+error: ignoring const execution_exception& while preparing to exit

@@ -1,0 +1,712 @@
+# Created by Octave 9.4.0, Wed Dec 02 14:34:15 2026 CST <lmj@iv-ydrvq735z4wuxjsd6ey2>
+# name: results
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: schemes
+# type: cell
+# rows: 1
+# columns: 3
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 8
+boundary
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 7
+twohalf
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 14
+twohalf_merged
+
+
+
+
+
+# name: labels
+# type: cell
+# rows: 1
+# columns: 8
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+combo-C0-COM0-NPT0
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+combo-C0-COM0-NPT1
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+combo-C0-COM1-NPT0
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+combo-C0-COM1-NPT1
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+combo-C1-COM0-NPT0
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+combo-C1-COM0-NPT1
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+combo-C1-COM1-NPT0
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+combo-C1-COM1-NPT1
+
+
+
+
+
+# name: steps
+# type: scalar
+1000
+
+
+# name: cadence
+# type: scalar
+10
+
+
+# name: repeats
+# type: scalar
+5
+
+
+# name: raw_seconds
+# type: matrix
+# ndims: 3
+ 5 8 3
+ 0.90416312217712402
+ 0.90464186668395996
+ 0.90597391128540039
+ 0.8963019847869873
+ 0.89555478096008301
+ 1.9773390293121338
+ 1.9740839004516602
+ 1.9603340625762939
+ 1.9611358642578125
+ 1.9585728645324707
+ 0.99985909461975098
+ 1.0013339519500732
+ 0.97849202156066895
+ 0.96898603439331055
+ 0.97210097312927246
+ 2.0896060466766357
+ 2.0537219047546387
+ 2.1040389537811279
+ 2.0409867763519287
+ 2.0401089191436768
+ 1.589177131652832
+ 1.5718729496002197
+ 1.5785989761352539
+ 1.5657780170440674
+ 1.5742981433868408
+ 3.0465140342712402
+ 3.0101969242095947
+ 3.0300118923187256
+ 3.0002799034118652
+ 3.0549478530883789
+ 1.6478419303894043
+ 1.6221499443054199
+ 1.6215789318084717
+ 1.626345157623291
+ 1.6271259784698486
+ 3.1305088996887207
+ 3.0894949436187744
+ 3.0945849418640137
+ 3.0680279731750488
+ 3.0747950077056885
+ 1.0690419673919678
+ 1.072645902633667
+ 1.0626239776611328
+ 1.0574688911437988
+ 1.0549519062042236
+ 2.15482497215271
+ 2.1371059417724609
+ 2.121675968170166
+ 2.1223800182342529
+ 2.1152958869934082
+ 1.1690199375152588
+ 1.1745929718017578
+ 1.1537721157073975
+ 1.148967981338501
+ 1.1505000591278076
+ 2.28135085105896
+ 2.2748539447784424
+ 2.2600409984588623
+ 2.2505550384521484
+ 2.2523999214172363
+ 1.7754080295562744
+ 1.7627618312835693
+ 1.7518548965454102
+ 1.7568800449371338
+ 1.7541298866271973
+ 3.2815718650817871
+ 3.2527449131011963
+ 3.2659521102905273
+ 3.2556090354919434
+ 3.2536060810089111
+ 1.8843579292297363
+ 1.8633759021759033
+ 1.8660249710083008
+ 1.8582189083099365
+ 1.8582029342651367
+ 3.3856339454650879
+ 3.327578067779541
+ 3.3270409107208252
+ 3.3435721397399902
+ 3.2893409729003906
+ 0.91829109191894531
+ 0.91870999336242676
+ 0.9191138744354248
+ 0.90942788124084473
+ 0.90884089469909668
+ 2.0491790771484375
+ 1.9933710098266602
+ 1.9848380088806152
+ 1.97511887550354
+ 1.9788010120391846
+ 1.0046820640563965
+ 0.99694514274597168
+ 0.98625802993774414
+ 0.98183894157409668
+ 0.98102378845214844
+ 2.0975649356842041
+ 2.0867550373077393
+ 2.0961799621582031
+ 2.0680291652679443
+ 2.0663681030273438
+ 1.6008510589599609
+ 1.6318669319152832
+ 1.5741579532623291
+ 1.573714017868042
+ 1.572178840637207
+ 3.0570530891418457
+ 3.0221090316772461
+ 3.0434250831604004
+ 3.0179059505462646
+ 3.0284900665283203
+ 1.6636519432067871
+ 1.6361660957336426
+ 1.6429710388183594
+ 1.6442399024963379
+ 1.6367409229278564
+ 3.1716330051422119
+ 3.1239438056945801
+ 3.1064159870147705
+ 3.0883059501647949
+ 3.0974569320678711
+
+
+# name: median_seconds
+# type: matrix
+# rows: 8
+# columns: 3
+ 0.90416312217712402 1.0626239776611328 0.91829109191894531
+ 1.9611358642578125 2.1223800182342529 1.9848380088806152
+ 0.97849202156066895 1.1537721157073975 0.98625802993774414
+ 2.0537219047546387 2.2600409984588623 2.0867550373077393
+ 1.5742981433868408 1.7568800449371338 1.5741579532623291
+ 3.0300118923187256 3.2556090354919434 3.0284900665283203
+ 1.626345157623291 1.8633759021759033 1.6429710388183594
+ 3.0894949436187744 3.327578067779541 3.1064159870147705
+
+
+# name: range_seconds
+# type: matrix
+# ndims: 3
+ 8 3 2
+ 0.89555478096008301
+ 1.9585728645324707
+ 0.96898603439331055
+ 2.0401089191436768
+ 1.5657780170440674
+ 3.0002799034118652
+ 1.6215789318084717
+ 3.0680279731750488
+ 1.0549519062042236
+ 2.1152958869934082
+ 1.148967981338501
+ 2.2505550384521484
+ 1.7518548965454102
+ 3.2527449131011963
+ 1.8582029342651367
+ 3.2893409729003906
+ 0.90884089469909668
+ 1.97511887550354
+ 0.98102378845214844
+ 2.0663681030273438
+ 1.572178840637207
+ 3.0179059505462646
+ 1.6361660957336426
+ 3.0883059501647949
+ 0.90597391128540039
+ 1.9773390293121338
+ 1.0013339519500732
+ 2.1040389537811279
+ 1.589177131652832
+ 3.0549478530883789
+ 1.6478419303894043
+ 3.1305088996887207
+ 1.072645902633667
+ 2.15482497215271
+ 1.1745929718017578
+ 2.28135085105896
+ 1.7754080295562744
+ 3.2815718650817871
+ 1.8843579292297363
+ 3.3856339454650879
+ 0.9191138744354248
+ 2.0491790771484375
+ 1.0046820640563965
+ 2.0975649356842041
+ 1.6318669319152832
+ 3.0570530891418457
+ 1.6636519432067871
+ 3.1716330051422119
+
+
+# name: execution_order
+# type: matrix
+# rows: 5
+# columns: 3
+ 1 2 3
+ 2 1 3
+ 2 3 1
+ 3 2 1
+ 3 1 2
+
+
+# name: force_calls
+# type: matrix
+# ndims: 3
+ 5 8 3
+ 1000
+ 1000
+ 1000
+ 1000
+ 1000
+ 2000
+ 2000
+ 2000
+ 2000
+ 2000
+ 1000
+ 1000
+ 1000
+ 1000
+ 1000
+ 2000
+ 2000
+ 2000
+ 2000
+ 2000
+ 1000
+ 1000
+ 1000
+ 1000
+ 1000
+ 2000
+ 2000
+ 2000
+ 2000
+ 2000
+ 1000
+ 1000
+ 1000
+ 1000
+ 1000
+ 2000
+ 2000
+ 2000
+ 2000
+ 2000
+ 1000
+ 1000
+ 1000
+ 1000
+ 1000
+ 2000
+ 2000
+ 2000
+ 2000
+ 2000
+ 1000
+ 1000
+ 1000
+ 1000
+ 1000
+ 2000
+ 2000
+ 2000
+ 2000
+ 2000
+ 1000
+ 1000
+ 1000
+ 1000
+ 1000
+ 2000
+ 2000
+ 2000
+ 2000
+ 2000
+ 1000
+ 1000
+ 1000
+ 1000
+ 1000
+ 2000
+ 2000
+ 2000
+ 2000
+ 2000
+ 1000
+ 1000
+ 1000
+ 1000
+ 1000
+ 2000
+ 2000
+ 2000
+ 2000
+ 2000
+ 1000
+ 1000
+ 1000
+ 1000
+ 1000
+ 2000
+ 2000
+ 2000
+ 2000
+ 2000
+ 1000
+ 1000
+ 1000
+ 1000
+ 1000
+ 2000
+ 2000
+ 2000
+ 2000
+ 2000
+ 1000
+ 1000
+ 1000
+ 1000
+ 1000
+ 2000
+ 2000
+ 2000
+ 2000
+ 2000
+
+
+# name: OU_calls_per_run
+# type: matrix
+# rows: 1
+# columns: 3
+ 1000 2000 1100
+
+
+# name: threads
+# type: scalar
+1
+
+
+# name: source_hashes
+# type: cell
+# rows: 16
+# columns: 2
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 12
+bd_advance.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+bd_force.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 13
+bd_geometry.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 9
+bd_init.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 7
+bd_ou.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 13
+bd_pressure.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+bd_pressure_risk.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 12
+bd_project.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 14
+bd_propagate.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+bd_random.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+bd_rcond.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 12
+bd_refresh.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+bd_shake.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 9
+bd_step.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+bd_stress.m
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 9
+bd_wrap.m
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+3206a85c038fc7d0ea6b5841970c0badbdf2fc4a226b78ff3b711850264e8e1f
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+d2960956ec42b86c89e2c1d933cc5f647d4755bb6e31ea727abcdbdf08e7b88a
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+4639488e6548f5a0b4d4a4b246506f089e9b5c18df0fe85f5e88252d6c2b408d
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+a5c2a4d3658a6de1f2622f099142f6b02b408a8a1eb42f01a4d934eaa23829c0
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+3fa3205b5024e64b08423b6b42494932706951bd5ad3e29c345dec8d2dd2dabc
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+a2c4f73aa160045e2cbb3964ce8f0f078fc655c3a33279ba540011469ecccb06
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+fa41b211247bfae32f938982869c2a1a24f84ca767d3be3b6bd990efdc0fd351
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+d7ff44b8ef30ba86e138860433cf719cca5d80c9e294ff614d52b534c07e58bf
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+08d3e4d02cc37a4250519add5e38d78894b731a2b2009eb12ef06a11938b6fa4
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+906dc67c88d3f04183f678eb779ec718451db5c069b89b60ceb71bc8aa319a73
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+d400253eaf96e07be241de2b2f1c5c3cce597ffd2f590696bc438855574a0034
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+ba8069783d06acf0f7e96fd2bfbf95e1a81783f7a24321b425d893537307ab93
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+25acce77da6456feb0e44b4237acf3fe83c0e024ec858140af08857d39cb9b44
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+d66035ec1426baf91c90a7ce65ba6a3f4f2cba1b2896a3d381d7cf40ff84826b
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+a7489b48d72e14ea58e50d19785c003e755e98e71ac9955959ab928a29e9db71
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 64
+568650681dc56b09271adfa7ee451b8ce20c79eea4dfa35c29c73e069dda0862
+
+
+
+
+
+# name: accuracy_evidence
+# type: sq_string
+# elements: 1
+# length: 114
+revision-analysis-T240.json and candidate-analysis-T240.json; qualify comparisons by their actual precision status
+
+
+# name: scope
+# type: sq_string
+# elements: 1
+# length: 108
+serial reference timing, equal physical endpoint velocity and output cadence; no production throughput claim
+
+
+
+

@@ -1,0 +1,1142 @@
+# Created by Octave 9.4.0, Wed Dec 02 14:31:23 2026 CST <lmj@iv-ydrvq735z4wuxjsd6ey2>
+# name: results
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 4
+# name: seed
+# type: scalar
+31001
+
+
+# name: independent_samples
+# type: scalar
+100000
+
+
+# name: cases
+# type: cell
+# rows: 1
+# columns: 21
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 28
+nonconstant_force_vv_refresh
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: dt
+# type: scalar
+0.10000000000000001
+
+
+# name: mass
+# type: scalar
+2
+
+
+# name: k
+# type: scalar
+4
+
+
+# name: q_error
+# type: scalar
+0
+
+
+# name: tolerance
+# type: scalar
+2.0000000000000002e-15
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 27
+mass_tangent_com_projection
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 2
+# name: mass
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 3 2
+
+
+# name: absolute_tolerance
+# type: scalar
+2e-14
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 24
+shared_atom_shake_rattle
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: steps
+# type: scalar
+100
+
+
+# name: dt
+# type: scalar
+0.0030000000000000001
+
+
+# name: position_residual
+# type: scalar
+0
+
+
+# name: velocity_residual
+# type: scalar
+2.7755575615628914e-17
+
+
+# name: tolerance
+# type: scalar
+9.9999999999999994e-12
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 16
+multi_box_images
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: reconstruction_tolerance
+# type: scalar
+9.9999999999999998e-13
+
+
+# name: q
+# type: matrix
+# rows: 2
+# columns: 3
+ 10.100000000000001 0 0
+ 11.100000000000001 0 0
+
+
+# name: image
+# type: matrix
+# rows: 2
+# columns: 3
+ 1 0 0
+ 1 0 0
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 24
+force_energy_derivatives
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 4
+# name: difference_step
+# type: scalar
+9.9999999999999995e-07
+
+
+# name: max_force_error
+# type: scalar
+7.9022233201442305e-11
+
+
+# name: tolerance
+# type: scalar
+2e-08
+
+
+# name: energy
+# type: scalar
+-0.49568492645539064
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 27
+molecular_virial_derivative
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: difference_step
+# type: scalar
+9.9999999999999995e-07
+
+
+# name: trace_Wmol
+# type: scalar
+-0.20733240347468662
+
+
+# name: finite_difference
+# type: scalar
+-0.2073324034124191
+
+
+# name: error
+# type: scalar
+6.226752446991668e-11
+
+
+# name: tolerance
+# type: scalar
+2e-08
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 32
+periodic_molecular_virial_images
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 4
+# name: difference_step
+# type: scalar
+9.9999999999999995e-07
+
+
+# name: cross_boundary_error
+# type: scalar
+2.7179325456927472e-10
+
+
+# name: tolerance
+# type: scalar
+2e-08
+
+
+# name: whole_molecule_image_invariance
+# type: bool
+1
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 27
+constraint_stress_curvature
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: centripetal_virial
+# type: scalar
+-0.32000000000000006
+
+
+# name: kinetic_yy
+# type: scalar
+0.32000000000000006
+
+
+# name: tolerance
+# type: scalar
+1e-13
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 28
+ou_covariance_and_caller_rng
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 12
+# name: seed
+# type: scalar
+31001
+
+
+# name: pressure_seed
+# type: scalar
+31002
+
+
+# name: N
+# type: scalar
+100000
+
+
+# name: gamma
+# type: scalar
+1.3
+
+
+# name: h
+# type: scalar
+0.17000000000000001
+
+
+# name: kT
+# type: scalar
+0.80000000000000004
+
+
+# name: means
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.0014929553307475524 0.00068223830578974633 0.0064115057752176198
+
+
+# name: covariance
+# type: matrix
+# rows: 3
+# columns: 3
+ 1.0041608265731732 0.0033665714229460519 0.0034550756118350632
+ 0.0033665714229460519 1.0082921559700375 -0.0047217177617214319
+ 0.0034550756118350632 -0.0047217177617214319 1.0009195260223835
+
+
+# name: mean_limit
+# type: scalar
+0.015811388300841896
+
+
+# name: cov_limit
+# type: scalar
+0.022360791579235303
+
+
+# name: stream_covariance
+# type: scalar
+0.0020431147578172278
+
+
+# name: stream_covariance_limit
+# type: scalar
+0.015811388300841896
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 28
+projected_ou_mass_covariance
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: independent_dimers
+# type: scalar
+100000
+
+
+# name: masses
+# type: matrix
+# rows: 1
+# columns: 2
+ 1 3
+
+
+# name: seed
+# type: scalar
+31001
+
+
+# name: h
+# type: scalar
+0.20000000000000001
+
+
+# name: gamma
+# type: scalar
+0.90000000000000002
+
+
+# name: kT
+# type: scalar
+0.69999999999999996
+
+
+# name: max_standard_errors
+# type: scalar
+2.143507301076689
+
+
+# name: threshold
+# type: scalar
+5
+
+
+# name: covariance
+# type: matrix
+# rows: 6
+# columns: 6
+ 0.053129844534980396 0.00034309081695933742 6.4598655878201019e-06 0.053129844534980396 0.00018840597355337723 -0.00013196050426868874
+ 0.00034309081695933742 0.21233688307422427 0.0010400255670936671 0.00034309081695933682 0.00030920288834881656 0.00040653130047866193
+ 6.4598655878201019e-06 0.0010400255670936671 0.21215190766013886 6.4598655878201985e-06 -5.6671022617967727e-05 0.00031422188667526582
+ 0.053129844534980396 0.00034309081695933682 6.4598655878201985e-06 0.053129844534980396 0.00018840597355337732 -0.00013196050426868896
+ 0.00018840597355337723 0.00030920288834881656 -5.6671022617967727e-05 0.00018840597355337732 0.070854692130332811 0.00047816312431476653
+ -0.00013196050426868874 0.00040653130047866193 0.00031422188667526582 -0.00013196050426868896 0.00047816312431476653 0.069868434635804416
+
+
+# name: target
+# type: matrix
+# rows: 6
+# columns: 6
+ 0.052906642937569567 0 0 0.052906642937569567 0 0
+ 0 0.21162657175027827 0 0 0 0
+ 0 0 0.21162657175027827 0 0 0
+ 0.052906642937569567 0 0 0.052906642937569567 0 0
+ 0 0 0 0 0.07054219058342609 0
+ 0 0 0 0 0 0.07054219058342609
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 31
+restart_and_stream_independence
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: steps
+# type: scalar
+8
+
+
+# name: checkpoint_after
+# type: scalar
+3
+
+
+# name: bitwise_replay
+# type: bool
+1
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 21
+reject_invalid_inputs
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 1
+# name: rejected_cases
+# type: scalar
+10
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 27
+runtime_box_and_real_inputs
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 1
+# name: rejected_cases
+# type: scalar
+6
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 29
+shake_failure_preserves_state
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 4
+# name: dt
+# type: scalar
+1
+
+
+# name: initial_relative_transverse_speed
+# type: scalar
+4
+
+
+# name: maxiter
+# type: scalar
+20
+
+
+# name: rejected_step
+# type: bool
+1
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 28
+pressure_mapping_and_refresh
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: volume_before
+# type: scalar
+216
+
+
+# name: volume_after
+# type: scalar
+216.45420320133201
+
+
+# name: tolerance
+# type: scalar
+9.9999999999999998e-13
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 26
+pressure_drift_and_failure
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: sqrt_volume_expected
+# type: scalar
+2.8199418433719519
+
+
+# name: kT
+# type: scalar
+0
+
+
+# name: dt
+# type: scalar
+0.10000000000000001
+
+
+# name: tolerance
+# type: scalar
+2.0000000000000002e-15
+
+
+# name: invalid_root_rejected
+# type: bool
+1
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 38
+pressure_independent_increment_moments
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 14
+# name: N
+# type: scalar
+100000
+
+
+# name: seed
+# type: scalar
+31002
+
+
+# name: h
+# type: scalar
+0.029999999999999999
+
+
+# name: kT
+# type: scalar
+0.80000000000000004
+
+
+# name: kappa
+# type: scalar
+0.40000000000000002
+
+
+# name: P0
+# type: scalar
+0.14999999999999999
+
+
+# name: initial_volume
+# type: scalar
+8
+
+
+# name: mean_dx
+# type: scalar
+0.0013273524788738381
+
+
+# name: mean_dx_expected
+# type: scalar
+0.0016970562748477146
+
+
+# name: variance_dx
+# type: scalar
+0.0047920620861294254
+
+
+# name: variance_dx_expected
+# type: scalar
+0.0048000000000000004
+
+
+# name: mean_standard_errors
+# type: scalar
+1.6874592387514982
+
+
+# name: variance_standard_errors
+# type: scalar
+0.3697838805280716
+
+
+# name: threshold
+# type: scalar
+5
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 28
+floating_numeric_input_types
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: integer_state_inputs_converted
+# type: bool
+1
+
+
+# name: integer_controls_converted
+# type: bool
+1
+
+
+# name: tolerance
+# type: scalar
+1e-14
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 52
+pressure_preserves_constraints_at_precision_boundary
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 4
+# name: q_magnitude
+# type: scalar
+1000000.6
+
+
+# name: bond_length
+# type: scalar
+0.99999999998603029
+
+
+# name: failed_update_atomic
+# type: bool
+1
+
+
+# name: tolerance
+# type: scalar
+9.9999999999999998e-13
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 23
+reject_rng_seed_aliases
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 1
+# name: colliding_seeds_rejected
+# type: matrix
+# rows: 1
+# columns: 2
+ 4294967295 4294967296
+
+
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: name
+# type: sq_string
+# elements: 1
+# length: 35
+refresh_synchronizes_periodic_views
+
+
+# name: status
+# type: sq_string
+# elements: 1
+# length: 4
+pass
+
+
+# name: detail
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 2
+# name: externally_mutated_q_H_synchronized
+# type: bool
+1
+
+
+# name: image
+# type: matrix
+# rows: 1
+# columns: 3
+ 3 -1 1
+
+
+
+
+
+
+
+
+
+# name: failures
+# type: scalar
+0
+
+
+
+

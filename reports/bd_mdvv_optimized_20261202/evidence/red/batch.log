@@ -1,0 +1,8 @@
+FAIL batch_endpoints_and_restart: 'bd_advance' undefined near line 44, column 10
+PASS projected_ou_semigroup
+{"cases":[{"name":"batch_endpoints_and_restart","pass":false,"detail":"'bd_advance' undefined near line 44, column 10"},{"name":"projected_ou_semigroup","pass":true,"detail":{"max_error":0}}],"failures":1}
+error: Revision behavior checks failed
+error: called from
+    assert at line 109 column 11
+    test_revision at line 16 column 28
+error: ignoring const execution_exception& while preparing to exit

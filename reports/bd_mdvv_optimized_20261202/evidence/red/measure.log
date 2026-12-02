@@ -1,0 +1,9 @@
+FAIL explicit_pressure_measure: Pressure must reject an unspecified target configurational measure
+FAIL momentum_vs_measure: Momentum COM removal must not silently remove a configurational V factor
+FAIL independent_recenter: Momentum policy must not shift coordinates implicitly
+{"cases":[{"name":"explicit_pressure_measure","pass":false,"detail":"Pressure must reject an unspecified target configurational measure"},{"name":"momentum_vs_measure","pass":false,"detail":"Momentum COM removal must not silently remove a configurational V factor"},{"name":"independent_recenter","pass":false,"detail":"Momentum policy must not shift coordinates implicitly"}],"failures":3}
+error: Revision behavior checks failed
+error: called from
+    assert at line 109 column 11
+    test_revision at line 16 column 28
+error: ignoring const execution_exception& while preparing to exit

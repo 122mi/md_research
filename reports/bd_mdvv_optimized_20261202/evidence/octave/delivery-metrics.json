@@ -1,0 +1,38 @@
+{
+  "primary_all8_pass": true,
+  "candidate_all8_pass": true,
+  "triatomic_duration": 480,
+  "max_triatomic_volume_bound": 3.155067620056855,
+  "max_triatomic_angle_bound": 0.005614183559120059,
+  "largest_recorded_log_conditional_risk": -2.4201018050707077,
+  "largest_recorded_conditional_risk": 0.08891256524862173,
+  "risk_scope": "recorded states only, no future cumulative or invariant proof",
+  "engineering_relative_time_reductions": [
+    0.09483903170834995,
+    0.0284353918518514,
+    0.16075234099586366
+  ],
+  "result_table": "results-tables.md",
+  "largest_recorded_risk_by_fixture": {
+    "primary8": {
+      "log_probability": -49.205337075859106,
+      "probability": 4.269663292901262e-22
+    },
+    "candidate8": {
+      "log_probability": -39.08592894516112,
+      "probability": 1.0597336847307376e-17
+    },
+    "triatomic-h0.002": {
+      "log_probability": -31.267919443900063,
+      "probability": 2.6333896535931032e-14
+    },
+    "triatomic-h0.004": {
+      "log_probability": -14.003718419798298,
+      "probability": 8.284424877594836e-07
+    },
+    "triatomic-h0.008": {
+      "log_probability": -2.4201018050707077,
+      "probability": 0.08891256524862173
+    }
+  }
+}

@@ -1,0 +1,11 @@
+combo-C0-COM0-NPT0 precision1 bounds0.01529 lim0.16 K0.4363/0.6
+combo-C0-COM0-NPT1 precision1 bounds[4.347 0.009342] lim[7.235 0.16] K0.3112/0.6
+combo-C0-COM1-NPT0 precision1 bounds0.01347 lim0.16 K0.3958/0.525
+combo-C0-COM1-NPT1 precision1 bounds[3.943 0.01289] lim[7.235 0.16] K0.3828/0.525
+combo-C1-COM0-NPT0 precision1 bounds0.0329 lim0.16 K0.4218/1
+combo-C1-COM0-NPT1 precision1 bounds[5.013 0.03331] lim[7.255 0.16] K0.4397/1
+combo-C1-COM1-NPT0 precision1 bounds0.03803 lim0.16 K0.3053/0.925
+combo-C1-COM1-NPT1 precision1 bounds[5.813 0.02987] lim[7.256 0.16] K0.4781/0.925
+triatomic h0.008 precision1 bounds[2.811 0.004692 0.004185 0.002964] lim[4.044 0.08 0.035 0.035]
+triatomic h0.004 precision1 bounds[3.155 0.006627 0.00342 0.003152] lim[4.044 0.08 0.035 0.035]
+error: ignoring const execution_exception& while preparing to exit

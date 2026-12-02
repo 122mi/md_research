@@ -1,0 +1,18 @@
+    boundary_covariance =
+
+       4.0134e-01   2.1046e-16
+       2.0747e-16   5.3333e-01
+
+    twohalf_covariance =
+
+       4.0134e-01   2.8602e-16
+       3.2229e-16   5.3333e-01
+
+    post_half_O_covariance =
+
+       4.0134e-01   2.0322e-16
+       2.0033e-16   5.3333e-01
+
+    max_error = 6.1062e-16
+    scope = stationary linear Markov-kernel identity; not global fatal-barostat invariant proof
+error: ignoring const execution_exception& while preparing to exit

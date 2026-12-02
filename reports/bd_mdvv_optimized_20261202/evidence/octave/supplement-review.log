@@ -1,0 +1,9 @@
+SECOND combo-C0-COM0-NPT0 pass1
+SECOND combo-C0-COM0-NPT1 pass1
+SECOND combo-C0-COM1-NPT0 pass1
+SECOND combo-C0-COM1-NPT1 pass1
+SECOND combo-C1-COM0-NPT0 pass1
+SECOND combo-C1-COM0-NPT1 pass1
+SECOND combo-C1-COM1-NPT0 pass1
+SECOND combo-C1-COM1-NPT1 pass1
+error: ignoring const execution_exception& while preparing to exit
